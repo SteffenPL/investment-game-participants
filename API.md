@@ -1,6 +1,6 @@
 # Investment Game · team API
 
-Build a client that manages $1.00 across five fictional businesses for 20 rounds. Fractional shares let you invest even a penny. Every real cent of inference costs 10 game cents. Your organizer provides the HTTPS base URL and one bearer token per scenario. Keep these credentials on your machine. Use the two practice scenarios to develop. Tag your strategy commit before you receive final access. Run that same strategy twice with fresh memory, once per final token. Your tournament score is the average of the two ending net wealth figures.
+Build a client that manages $1.00 across five fictional businesses for 20 rounds. Fractional shares let you invest even a penny. Every real cent ($0.01) of model use costs 10 game cents ($0.10). Your organizer provides the HTTPS base URL and one bearer token per scenario. Keep these credentials on your machine. Use the two practice scenarios to develop. Tag your strategy commit before you receive final access. Run that same strategy twice with fresh memory, once per final token. Your tournament score is the average of the two ending net wealth figures.
 
 ## Open training
 
@@ -24,9 +24,11 @@ Weights are nonnegative whole percentages totaling 100. Omitted symbols have zer
 
 If the reply is lost, retry the same round with the identical decision. A conflicting decision for a settled round returns HTTP 409. To resume, GET `/runs/{id}`. GET `/runs` lists your token's runs. Starting another practice run resets the portfolio. Starting a final again resumes it.
 
+To record model spend outside the arena meter, add a decimal USD string to your decision, for example `{"hold":true,"manual_cost_usd":"0.0003"}`. That adds $0.003 (0.3¢) to fees when the round settles. Enter only this round’s additional spend. Repeating the same decision returns the original receipt. The pricing-page calculator only previews fees.
+
 ## Use a model
 
-GET `/pricing` for model aliases and input/output prices in game dollars per million tokens. All inference, including local models used by your strategy, goes through the arena meter. POST to `/runs/{id}/rounds/{round}/inference/{uuid}` using a fresh UUID per call. The JSON body has this shape:
+GET `/pricing` for model aliases and input/output prices in game dollars per million tokens. Calls through this endpoint are metered automatically. POST to `/runs/{id}/rounds/{round}/inference/{uuid}` using a fresh UUID per call. The JSON body has this shape:
 
     {"model":"small","messages":[{"role":"user","content":"Summarize this bulletin: ..."}]}
 

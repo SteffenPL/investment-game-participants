@@ -1,6 +1,6 @@
 # Investment Game
 
-**Invest your first dollar.** Start with $1.00, buy fractional shares in five stalls, and play 20 rounds. Reading the news is free. Every **1¢ of model use costs 10¢** of your final score.
+**Invest your first dollar.** Start with $1.00, buy fractional shares in five stalls, and play 20 rounds. Reading the news is free. Every real cent ($0.01) of model use costs 10 game cents ($0.10).
 
 [Play the Fish Market](https://investment-game.exe.xyz/?play=practice-harbor) · [Play the Great Grill-Off](https://investment-game.exe.xyz/?play=practice-grid)
 
