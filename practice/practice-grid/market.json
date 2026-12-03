@@ -10,6 +10,7 @@
   "mandate": "Buy shares in five food stalls competing for lunch money. A big win for one stall takes diners from the next stall on the menu: Pork, Chicken, Beef, Corn, Mushrooms, then back to Pork. Check today's final plate count. Your first dollar buys fractional shares in any stall. Every real cent ($0.01) of model use costs 10 game cents ($0.10).",
   "starting_cash": 1.0,
   "compute_fee_multiplier": 10,
+  "edition": 3,
   "rounds": [
     {
       "round": 1,
@@ -22,56 +23,56 @@
       },
       "news": [
         {
-          "title": "Mushrooms · Stall diary",
+          "title": "Mushrooms · Count sheet",
           "source": "The Sizzling Times",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-00.png"
         },
         {
-          "title": "Pork · Stall diary",
+          "title": "Pork · Market gossip",
           "source": "The Sizzling Times",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-01.png"
         },
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Market gossip",
           "source": "The Sizzling Times",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-02.png"
         },
         {
-          "title": "Chicken · Stall diary",
+          "title": "Chicken · Market gossip",
           "source": "Ticket booth",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-03.txt"
         },
         {
-          "title": "Mushrooms · Market gossip",
+          "title": "Mushrooms · Stall diary",
           "source": "The Sizzling Times",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-04.txt"
         },
         {
-          "title": "Mushrooms · Stall diary",
+          "title": "Mushrooms · Market gossip",
           "source": "The lunch queue",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-05.png"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Market gossip",
           "source": "The lunch queue",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-06.txt"
         },
         {
-          "title": "Chicken · Market gossip",
+          "title": "Chicken · Count sheet",
           "source": "Ticket booth",
           "round": 1,
           "media_type": "text/plain",
@@ -97,28 +98,28 @@
           "file": "round-02/item-00.png"
         },
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Market gossip",
           "source": "The lunch queue",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-01.txt"
         },
         {
-          "title": "Pork · Market gossip",
+          "title": "Pork · Count sheet",
           "source": "The Sizzling Times",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-02.png"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Stall diary",
           "source": "The lunch queue",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-03.png"
         },
         {
-          "title": "Pork · Market gossip",
+          "title": "Pork · Stall diary",
           "source": "Ticket booth",
           "round": 2,
           "media_type": "image/png",
@@ -132,14 +133,14 @@
           "file": "round-02/item-05.txt"
         },
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Market gossip",
           "source": "The lunch queue",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-06.txt"
         },
         {
-          "title": "Corn · Market gossip",
+          "title": "Corn · Stall diary",
           "source": "The lunch queue",
           "round": 2,
           "media_type": "text/plain",
@@ -165,14 +166,14 @@
           "file": "round-03/item-00.png"
         },
         {
-          "title": "Pork · Market gossip",
+          "title": "Pork · Count sheet",
           "source": "The lunch queue",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-01.png"
         },
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Stall diary",
           "source": "The lunch queue",
           "round": 3,
           "media_type": "text/plain",
@@ -200,14 +201,14 @@
           "file": "round-03/item-05.png"
         },
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Market gossip",
           "source": "Ticket booth",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-06.txt"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Market gossip",
           "source": "The Sizzling Times",
           "round": 3,
           "media_type": "text/plain",
@@ -220,27 +221,27 @@
       "prices": {
         "A": 69.02,
         "B": 134.71,
-        "C": 123.68,
-        "D": 60.63,
+        "C": 133.09,
+        "D": 56.54,
         "E": 52.92
       },
       "news": [
         {
-          "title": "Chicken · Market gossip",
+          "title": "Chicken · Count sheet",
           "source": "The lunch queue",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-00.png"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Stall diary",
           "source": "The lunch queue",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-01.txt"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Stall diary",
           "source": "Ticket booth",
           "round": 4,
           "media_type": "image/png",
@@ -254,21 +255,21 @@
           "file": "round-04/item-03.png"
         },
         {
-          "title": "Beef · Count sheet",
+          "title": "Beef · Stall diary",
           "source": "The lunch queue",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-04.txt"
         },
         {
-          "title": "Corn · Market gossip",
+          "title": "Corn · Stall diary",
           "source": "The Sizzling Times",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-05.png"
         },
         {
-          "title": "Chicken · Market gossip",
+          "title": "Chicken · Count sheet",
           "source": "Ticket booth",
           "round": 4,
           "media_type": "text/plain",
@@ -288,27 +289,27 @@
       "prices": {
         "A": 68.81,
         "B": 135.18,
-        "C": 124.22,
-        "D": 60.44,
+        "C": 133.68,
+        "D": 56.36,
         "E": 53.14
       },
       "news": [
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Market gossip",
           "source": "The lunch queue",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-00.png"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Stall diary",
           "source": "The lunch queue",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-01.txt"
         },
         {
-          "title": "Beef · Stall diary",
+          "title": "Beef · Count sheet",
           "source": "The lunch queue",
           "round": 5,
           "media_type": "image/png",
@@ -329,7 +330,7 @@
           "file": "round-05/item-04.txt"
         },
         {
-          "title": "Chicken · Market gossip",
+          "title": "Chicken · Stall diary",
           "source": "The Sizzling Times",
           "round": 5,
           "media_type": "image/png",
@@ -343,7 +344,7 @@
           "file": "round-05/item-06.txt"
         },
         {
-          "title": "Mushrooms · Stall diary",
+          "title": "Mushrooms · Market gossip",
           "source": "The Sizzling Times",
           "round": 5,
           "media_type": "text/plain",
@@ -356,20 +357,20 @@
       "prices": {
         "A": 68.84,
         "B": 133.87,
-        "C": 124.53,
-        "D": 59.94,
+        "C": 134.01,
+        "D": 55.9,
         "E": 53.28
       },
       "news": [
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Market gossip",
           "source": "The Sizzling Times",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-00.png"
         },
         {
-          "title": "Beef · Count sheet",
+          "title": "Beef · Market gossip",
           "source": "The Sizzling Times",
           "round": 6,
           "media_type": "text/plain",
@@ -383,7 +384,7 @@
           "file": "round-06/item-02.png"
         },
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Stall diary",
           "source": "The Sizzling Times",
           "round": 6,
           "media_type": "text/plain",
@@ -397,21 +398,21 @@
           "file": "round-06/item-04.txt"
         },
         {
-          "title": "Chicken · Market gossip",
+          "title": "Chicken · Stall diary",
           "source": "The lunch queue",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-05.png"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Stall diary",
           "source": "Ticket booth",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-06.txt"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Stall diary",
           "source": "The Sizzling Times",
           "round": 6,
           "media_type": "image/png",
@@ -423,21 +424,21 @@
       "round": 7,
       "prices": {
         "A": 68.61,
-        "B": 160.76,
-        "C": 112.59,
-        "D": 59.87,
+        "B": 153.13,
+        "C": 130.71,
+        "D": 55.84,
         "E": 53.31
       },
       "news": [
         {
-          "title": "Mushrooms · Stall diary",
+          "title": "Mushrooms · Market gossip",
           "source": "Ticket booth",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-00.png"
         },
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Stall diary",
           "source": "The Sizzling Times",
           "round": 7,
           "media_type": "text/plain",
@@ -451,7 +452,7 @@
           "file": "round-07/item-02.txt"
         },
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Count sheet",
           "source": "Ticket booth",
           "round": 7,
           "media_type": "image/png",
@@ -479,7 +480,7 @@
           "file": "round-07/item-06.png"
         },
         {
-          "title": "Chicken · Stall diary",
+          "title": "Chicken · Market gossip",
           "source": "The Sizzling Times",
           "round": 7,
           "media_type": "text/plain",
@@ -491,9 +492,9 @@
       "round": 8,
       "prices": {
         "A": 68.92,
-        "B": 159.22,
-        "C": 111.88,
-        "D": 59.8,
+        "B": 151.66,
+        "C": 129.89,
+        "D": 55.77,
         "E": 53.63
       },
       "news": [
@@ -533,7 +534,7 @@
           "file": "round-08/item-04.png"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Market gossip",
           "source": "The Sizzling Times",
           "round": 8,
           "media_type": "text/plain",
@@ -547,7 +548,7 @@
           "file": "round-08/item-06.png"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Stall diary",
           "source": "The Sizzling Times",
           "round": 8,
           "media_type": "text/plain",
@@ -558,29 +559,29 @@
     {
       "round": 9,
       "prices": {
-        "A": 75.32,
-        "B": 157.91,
-        "C": 112.13,
-        "D": 60.22,
-        "E": 43.41
+        "A": 70.66,
+        "B": 150.42,
+        "C": 130.18,
+        "D": 56.17,
+        "E": 46.3
       },
       "news": [
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Market gossip",
           "source": "The lunch queue",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-00.png"
         },
         {
-          "title": "Corn · Market gossip",
+          "title": "Corn · Count sheet",
           "source": "The lunch queue",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-01.txt"
         },
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Count sheet",
           "source": "The Sizzling Times",
           "round": 9,
           "media_type": "image/png",
@@ -601,14 +602,14 @@
           "file": "round-09/item-04.txt"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Stall diary",
           "source": "The Sizzling Times",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-05.png"
         },
         {
-          "title": "Mushrooms · Stall diary",
+          "title": "Mushrooms · Market gossip",
           "source": "The lunch queue",
           "round": 9,
           "media_type": "text/plain",
@@ -626,29 +627,29 @@
     {
       "round": 10,
       "prices": {
-        "A": 75.59,
-        "B": 158.75,
-        "C": 111.41,
-        "D": 59.59,
-        "E": 43.6
+        "A": 70.91,
+        "B": 151.22,
+        "C": 129.35,
+        "D": 55.59,
+        "E": 46.5
       },
       "news": [
         {
-          "title": "Beef · Count sheet",
+          "title": "Beef · Stall diary",
           "source": "Ticket booth",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-00.png"
         },
         {
-          "title": "Beef · Stall diary",
+          "title": "Beef · Count sheet",
           "source": "Ticket booth",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-01.png"
         },
         {
-          "title": "Chicken · Stall diary",
+          "title": "Chicken · Market gossip",
           "source": "The Sizzling Times",
           "round": 10,
           "media_type": "text/plain",
@@ -669,21 +670,21 @@
           "file": "round-10/item-04.txt"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Count sheet",
           "source": "The Sizzling Times",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-05.txt"
         },
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Stall diary",
           "source": "The Sizzling Times",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-06.png"
         },
         {
-          "title": "Beef · Count sheet",
+          "title": "Beef · Market gossip",
           "source": "The Sizzling Times",
           "round": 10,
           "media_type": "image/png",
@@ -694,22 +695,22 @@
     {
       "round": 11,
       "prices": {
-        "A": 75.99,
-        "B": 158.4,
-        "C": 112.31,
-        "D": 60.12,
-        "E": 43.77
+        "A": 71.29,
+        "B": 150.89,
+        "C": 130.4,
+        "D": 56.08,
+        "E": 46.68
       },
       "news": [
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Count sheet",
           "source": "Ticket booth",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-00.png"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Stall diary",
           "source": "Ticket booth",
           "round": 11,
           "media_type": "image/png",
@@ -723,21 +724,21 @@
           "file": "round-11/item-02.png"
         },
         {
-          "title": "Chicken · Market gossip",
+          "title": "Chicken · Stall diary",
           "source": "Ticket booth",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-03.txt"
         },
         {
-          "title": "Pork · Stall diary",
+          "title": "Pork · Count sheet",
           "source": "Ticket booth",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-04.txt"
         },
         {
-          "title": "Beef · Count sheet",
+          "title": "Beef · Stall diary",
           "source": "The lunch queue",
           "round": 11,
           "media_type": "text/plain",
@@ -751,7 +752,7 @@
           "file": "round-11/item-06.png"
         },
         {
-          "title": "Mushrooms · Market gossip",
+          "title": "Mushrooms · Stall diary",
           "source": "The Sizzling Times",
           "round": 11,
           "media_type": "text/plain",
@@ -762,43 +763,43 @@
     {
       "round": 12,
       "prices": {
-        "A": 75.59,
-        "B": 156.8,
-        "C": 113.35,
-        "D": 59.66,
-        "E": 43.92
+        "A": 70.92,
+        "B": 149.37,
+        "C": 131.61,
+        "D": 55.65,
+        "E": 46.84
       },
       "news": [
         {
-          "title": "Pork · Stall diary",
+          "title": "Pork · Market gossip",
           "source": "The Sizzling Times",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-00.txt"
         },
         {
-          "title": "Beef · Stall diary",
+          "title": "Beef · Count sheet",
           "source": "The Sizzling Times",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-01.png"
         },
         {
-          "title": "Beef · Stall diary",
+          "title": "Beef · Market gossip",
           "source": "The lunch queue",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-02.txt"
         },
         {
-          "title": "Chicken · Stall diary",
+          "title": "Chicken · Market gossip",
           "source": "The Sizzling Times",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-03.png"
         },
         {
-          "title": "Beef · Count sheet",
+          "title": "Beef · Market gossip",
           "source": "The Sizzling Times",
           "round": 12,
           "media_type": "image/png",
@@ -819,7 +820,7 @@
           "file": "round-12/item-06.txt"
         },
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Market gossip",
           "source": "The lunch queue",
           "round": 12,
           "media_type": "image/png",
@@ -830,50 +831,50 @@
     {
       "round": 13,
       "prices": {
-        "A": 75.26,
-        "B": 155.4,
-        "C": 114.23,
-        "D": 59.62,
-        "E": 43.46
+        "A": 70.61,
+        "B": 148.04,
+        "C": 132.64,
+        "D": 55.62,
+        "E": 46.35
       },
       "news": [
         {
-          "title": "Beef · Stall diary",
+          "title": "Beef · Market gossip",
           "source": "The Sizzling Times",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-00.png"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Stall diary",
           "source": "The lunch queue",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-01.txt"
         },
         {
-          "title": "Chicken · Stall diary",
+          "title": "Chicken · Market gossip",
           "source": "The Sizzling Times",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-02.png"
         },
         {
-          "title": "Pork · Stall diary",
+          "title": "Pork · Count sheet",
           "source": "Ticket booth",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-03.txt"
         },
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Market gossip",
           "source": "The lunch queue",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-04.txt"
         },
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Stall diary",
           "source": "The lunch queue",
           "round": 13,
           "media_type": "image/png",
@@ -887,7 +888,7 @@
           "file": "round-13/item-06.txt"
         },
         {
-          "title": "Pork · Market gossip",
+          "title": "Pork · Count sheet",
           "source": "The Sizzling Times",
           "round": 13,
           "media_type": "image/png",
@@ -898,11 +899,11 @@
     {
       "round": 14,
       "prices": {
-        "A": 88.02,
-        "B": 140.79,
-        "C": 114.74,
-        "D": 59.4,
-        "E": 43.32
+        "A": 79.2,
+        "B": 143.01,
+        "C": 133.24,
+        "D": 55.41,
+        "E": 46.2
       },
       "news": [
         {
@@ -927,21 +928,21 @@
           "file": "round-14/item-02.txt"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Market gossip",
           "source": "The Sizzling Times",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-03.png"
         },
         {
-          "title": "Pork · Stall diary",
+          "title": "Pork · Market gossip",
           "source": "Ticket booth",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-04.txt"
         },
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Stall diary",
           "source": "Ticket booth",
           "round": 14,
           "media_type": "text/plain",
@@ -955,7 +956,7 @@
           "file": "round-14/item-06.png"
         },
         {
-          "title": "Mushrooms · Market gossip",
+          "title": "Mushrooms · Stall diary",
           "source": "The Sizzling Times",
           "round": 14,
           "media_type": "image/png",
@@ -966,36 +967,36 @@
     {
       "round": 15,
       "prices": {
-        "A": 88.26,
-        "B": 140.24,
-        "C": 115.49,
-        "D": 59.76,
-        "E": 43.55
+        "A": 79.41,
+        "B": 142.45,
+        "C": 134.11,
+        "D": 55.75,
+        "E": 46.44
       },
       "news": [
         {
-          "title": "Chicken · Stall diary",
+          "title": "Chicken · Market gossip",
           "source": "The lunch queue",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-00.png"
         },
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Market gossip",
           "source": "Ticket booth",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-01.txt"
         },
         {
-          "title": "Mushrooms · Market gossip",
+          "title": "Mushrooms · Count sheet",
           "source": "The lunch queue",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-02.png"
         },
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Stall diary",
           "source": "Ticket booth",
           "round": 15,
           "media_type": "image/png",
@@ -1009,21 +1010,21 @@
           "file": "round-15/item-04.png"
         },
         {
-          "title": "Pork · Market gossip",
+          "title": "Pork · Stall diary",
           "source": "The Sizzling Times",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-05.txt"
         },
         {
-          "title": "Pork · Market gossip",
+          "title": "Pork · Stall diary",
           "source": "Ticket booth",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-06.txt"
         },
         {
-          "title": "Mushrooms · Market gossip",
+          "title": "Mushrooms · Count sheet",
           "source": "The lunch queue",
           "round": 15,
           "media_type": "text/plain",
@@ -1034,57 +1035,57 @@
     {
       "round": 16,
       "prices": {
-        "A": 87.7,
-        "B": 140.89,
-        "C": 114.27,
-        "D": 59.88,
-        "E": 43.89
+        "A": 78.91,
+        "B": 143.11,
+        "C": 132.69,
+        "D": 55.86,
+        "E": 46.8
       },
       "news": [
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Stall diary",
           "source": "Ticket booth",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-00.txt"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Market gossip",
           "source": "The Sizzling Times",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-01.txt"
         },
         {
-          "title": "Pork · Stall diary",
+          "title": "Pork · Market gossip",
           "source": "The Sizzling Times",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-02.png"
         },
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Market gossip",
           "source": "The lunch queue",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-03.txt"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Count sheet",
           "source": "The lunch queue",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-04.txt"
         },
         {
-          "title": "Mushrooms · Market gossip",
+          "title": "Mushrooms · Stall diary",
           "source": "The lunch queue",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-05.png"
         },
         {
-          "title": "Beef · Stall diary",
+          "title": "Beef · Count sheet",
           "source": "The lunch queue",
           "round": 16,
           "media_type": "image/png",
@@ -1102,15 +1103,15 @@
     {
       "round": 17,
       "prices": {
-        "A": 87.99,
-        "B": 141.04,
-        "C": 114.45,
-        "D": 59.98,
-        "E": 43.61
+        "A": 79.17,
+        "B": 143.27,
+        "C": 132.9,
+        "D": 55.95,
+        "E": 46.51
       },
       "news": [
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Stall diary",
           "source": "The lunch queue",
           "round": 17,
           "media_type": "image/png",
@@ -1131,14 +1132,14 @@
           "file": "round-17/item-02.txt"
         },
         {
-          "title": "Chicken · Market gossip",
+          "title": "Chicken · Stall diary",
           "source": "The Sizzling Times",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-03.txt"
         },
         {
-          "title": "Pork · Stall diary",
+          "title": "Pork · Market gossip",
           "source": "The Sizzling Times",
           "round": 17,
           "media_type": "image/png",
@@ -1152,7 +1153,7 @@
           "file": "round-17/item-05.txt"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Stall diary",
           "source": "Ticket booth",
           "round": 17,
           "media_type": "text/plain",
@@ -1170,22 +1171,22 @@
     {
       "round": 18,
       "prices": {
-        "A": 87.23,
-        "B": 110.07,
-        "C": 128.56,
-        "D": 59.65,
-        "E": 43.78
+        "A": 78.49,
+        "B": 121.26,
+        "C": 138.32,
+        "D": 55.64,
+        "E": 46.69
       },
       "news": [
         {
-          "title": "Beef · Count sheet",
+          "title": "Beef · Stall diary",
           "source": "The Sizzling Times",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-00.txt"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Stall diary",
           "source": "The Sizzling Times",
           "round": 18,
           "media_type": "text/plain",
@@ -1199,7 +1200,7 @@
           "file": "round-18/item-02.png"
         },
         {
-          "title": "Mushrooms · Stall diary",
+          "title": "Mushrooms · Market gossip",
           "source": "The Sizzling Times",
           "round": 18,
           "media_type": "image/png",
@@ -1213,14 +1214,14 @@
           "file": "round-18/item-04.txt"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Market gossip",
           "source": "The Sizzling Times",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-05.png"
         },
         {
-          "title": "Corn · Market gossip",
+          "title": "Corn · Stall diary",
           "source": "Ticket booth",
           "round": 18,
           "media_type": "image/png",
@@ -1238,11 +1239,11 @@
     {
       "round": 19,
       "prices": {
-        "A": 87.93,
-        "B": 111.1,
-        "C": 127.42,
-        "D": 59.29,
-        "E": 44.25
+        "A": 79.12,
+        "B": 122.4,
+        "C": 137.09,
+        "D": 55.31,
+        "E": 47.19
       },
       "news": [
         {
@@ -1253,14 +1254,14 @@
           "file": "round-19/item-00.txt"
         },
         {
-          "title": "Corn · Market gossip",
+          "title": "Corn · Count sheet",
           "source": "The Sizzling Times",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-01.png"
         },
         {
-          "title": "Pork · Count sheet",
+          "title": "Pork · Stall diary",
           "source": "The lunch queue",
           "round": 19,
           "media_type": "image/png",
@@ -1281,14 +1282,14 @@
           "file": "round-19/item-04.txt"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Stall diary",
           "source": "Ticket booth",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-05.png"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Market gossip",
           "source": "Ticket booth",
           "round": 19,
           "media_type": "text/plain",
@@ -1306,15 +1307,15 @@
     {
       "round": 20,
       "prices": {
-        "A": 88.6,
-        "B": 110.76,
-        "C": 126.48,
-        "D": 58.96,
-        "E": 44.56
+        "A": 79.72,
+        "B": 122.02,
+        "C": 136.08,
+        "D": 55.01,
+        "E": 47.52
       },
       "news": [
         {
-          "title": "Mushrooms · Count sheet",
+          "title": "Mushrooms · Market gossip",
           "source": "The lunch queue",
           "round": 20,
           "media_type": "image/png",
@@ -1328,42 +1329,42 @@
           "file": "round-20/item-01.png"
         },
         {
-          "title": "Chicken · Stall diary",
+          "title": "Chicken · Market gossip",
           "source": "Ticket booth",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-02.txt"
         },
         {
-          "title": "Corn · Stall diary",
+          "title": "Corn · Market gossip",
           "source": "The lunch queue",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-03.png"
         },
         {
-          "title": "Chicken · Count sheet",
+          "title": "Chicken · Stall diary",
           "source": "Ticket booth",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-04.txt"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Market gossip",
           "source": "The lunch queue",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-05.png"
         },
         {
-          "title": "Beef · Market gossip",
+          "title": "Beef · Count sheet",
           "source": "The lunch queue",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-06.txt"
         },
         {
-          "title": "Corn · Count sheet",
+          "title": "Corn · Market gossip",
           "source": "Ticket booth",
           "round": 20,
           "media_type": "text/plain",
@@ -1373,10 +1374,10 @@
     }
   ],
   "closing_prices": {
-    "A": 89.39,
-    "B": 109.62,
-    "C": 126.83,
-    "D": 68.95,
-    "E": 40.05
+    "A": 80.43,
+    "B": 120.76,
+    "C": 136.46,
+    "D": 61.52,
+    "E": 45.73
   }
 }

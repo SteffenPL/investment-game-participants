@@ -4,7 +4,7 @@ Build a client that manages $1.00 across five fictional businesses for 20 rounds
 
 ## Open training
 
-Play by hand at [Valley Market](https://investment-game.exe.xyz/). Both training stalls open without a token. To use the same public mode from code, POST `{"decisions":[]}` to `/practice/practice-harbor/play` or `/practice/practice-grid/play`. Read the returned `state` and its news URLs. Append one decision to your history and POST it again for the next observation and receipt. Sending an empty history restarts training. This mode uses local history and has no metered model calls. The team protocol below supports stored runs, inference, and scored finals.
+Play by hand at [Valley Market](https://investment-game.exe.xyz/). Both training stalls open without a token. To use the same public mode from code, POST `{"decisions":[]}` to `/practice/practice-harbor/play` or `/practice/practice-grid/play`. Read the returned `state` and its news URLs. Include its `edition` alongside `decisions` in subsequent requests to keep playing the same release. Append one decision to your history and POST it again for the next observation and receipt. Sending an empty history restarts training. This mode uses local history and has no metered model calls. The team protocol below supports stored runs, inference, and scored finals.
 
 ## Play a round
 

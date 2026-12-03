@@ -1,54 +1,54 @@
 [
   {
     "item": 3,
-    "linked_move_pct": 11.23,
+    "linked_move_pct": 3.73,
     "linked_symbol": "D",
-    "move_pct": -21.07,
+    "move_pct": -15.07,
     "reason": "Beef: 244 plates sold, compared with 400 expected.",
     "round": 3,
     "symbol": "C"
   },
   {
     "item": 2,
-    "linked_move_pct": -9.59,
+    "linked_move_pct": -2.46,
     "linked_symbol": "C",
-    "move_pct": 20.09,
+    "move_pct": 14.39,
     "reason": "Chicken: 341 plates sold, compared with 240 expected.",
     "round": 6,
     "symbol": "B"
   },
   {
     "item": 4,
-    "linked_move_pct": 9.28,
+    "linked_move_pct": 2.53,
     "linked_symbol": "A",
-    "move_pct": -19.06,
+    "move_pct": -13.66,
     "reason": "Mushrooms: 151 plates sold, compared with 240 expected.",
     "round": 8,
     "symbol": "E"
   },
   {
     "item": 7,
-    "linked_move_pct": -9.4,
+    "linked_move_pct": -3.4,
     "linked_symbol": "B",
-    "move_pct": 16.96,
+    "move_pct": 12.16,
     "reason": "Pork: 109 plates sold, compared with 80 expected.",
     "round": 13,
     "symbol": "A"
   },
   {
     "item": 7,
-    "linked_move_pct": 12.33,
+    "linked_move_pct": 4.08,
     "linked_symbol": "C",
-    "move_pct": -21.96,
+    "move_pct": -15.36,
     "reason": "Chicken: 139 plates sold, compared with 240 expected.",
     "round": 17,
     "symbol": "B"
   },
   {
     "item": 7,
-    "linked_move_pct": -10.13,
+    "linked_move_pct": -3.76,
     "linked_symbol": "E",
-    "move_pct": 16.94,
+    "move_pct": 11.84,
     "reason": "Corn: 564 plates sold, compared with 400 expected.",
     "round": 20,
     "symbol": "D"

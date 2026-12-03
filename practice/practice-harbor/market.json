@@ -10,6 +10,7 @@
   "mandate": "Buy shares in five fish stalls. A big sale beats the stall's forecast and helps its share price. Look for today's final count. A seagull's guess is still a guess. Your first dollar buys fractional shares in any stall. Every real cent ($0.01) of model use costs 10 game cents ($0.10).",
   "starting_cash": 1.0,
   "compute_fee_multiplier": 10,
+  "edition": 3,
   "rounds": [
     {
       "round": 1,
@@ -22,7 +23,7 @@
       },
       "news": [
         {
-          "title": "Salmon · Count sheet",
+          "title": "Salmon · Stall diary",
           "source": "The Daily Gull",
           "round": 1,
           "media_type": "image/png",
@@ -36,35 +37,35 @@
           "file": "round-01/item-01.txt"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Count sheet",
           "source": "The Daily Gull",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-02.txt"
         },
         {
-          "title": "Cod · Count sheet",
+          "title": "Cod · Market gossip",
           "source": "The Daily Gull",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-03.png"
         },
         {
-          "title": "Tuna · Market gossip",
+          "title": "Tuna · Stall diary",
           "source": "The Daily Gull",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-04.txt"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Market gossip",
           "source": "Fish market board",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-05.txt"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Market gossip",
           "source": "The Daily Gull",
           "round": 1,
           "media_type": "image/png",
@@ -90,7 +91,7 @@
       },
       "news": [
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Market gossip",
           "source": "The Daily Gull",
           "round": 2,
           "media_type": "text/plain",
@@ -111,35 +112,35 @@
           "file": "round-02/item-02.png"
         },
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Stall diary",
           "source": "The Daily Gull",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-03.txt"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Market gossip",
           "source": "Dock scales",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-04.png"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Market gossip",
           "source": "Dock scales",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-05.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Market gossip",
           "source": "Dock scales",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-06.png"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Count sheet",
           "source": "Fish market board",
           "round": 2,
           "media_type": "text/plain",
@@ -158,28 +159,28 @@
       },
       "news": [
         {
-          "title": "Cod · Stall diary",
+          "title": "Cod · Market gossip",
           "source": "Dock scales",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-00.txt"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Market gossip",
           "source": "Dock scales",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-01.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Stall diary",
           "source": "Dock scales",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-02.txt"
         },
         {
-          "title": "Cod · Market gossip",
+          "title": "Cod · Count sheet",
           "source": "Dock scales",
           "round": 3,
           "media_type": "text/plain",
@@ -193,21 +194,21 @@
           "file": "round-03/item-04.txt"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Count sheet",
           "source": "The Daily Gull",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-05.png"
         },
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Stall diary",
           "source": "Dock scales",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-06.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Market gossip",
           "source": "Dock scales",
           "round": 3,
           "media_type": "image/png",
@@ -226,7 +227,7 @@
       },
       "news": [
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Market gossip",
           "source": "Dock scales",
           "round": 4,
           "media_type": "text/plain",
@@ -240,14 +241,14 @@
           "file": "round-04/item-01.png"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Stall diary",
           "source": "Dock scales",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-02.txt"
         },
         {
-          "title": "Herring · Count sheet",
+          "title": "Herring · Stall diary",
           "source": "Fish market board",
           "round": 4,
           "media_type": "image/png",
@@ -261,7 +262,7 @@
           "file": "round-04/item-04.png"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Count sheet",
           "source": "Fish market board",
           "round": 4,
           "media_type": "text/plain",
@@ -315,14 +316,14 @@
           "file": "round-05/item-02.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Market gossip",
           "source": "Fish market board",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-03.txt"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Count sheet",
           "source": "Dock scales",
           "round": 5,
           "media_type": "text/plain",
@@ -336,14 +337,14 @@
           "file": "round-05/item-05.png"
         },
         {
-          "title": "Salmon · Market gossip",
+          "title": "Salmon · Stall diary",
           "source": "Dock scales",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-06.txt"
         },
         {
-          "title": "Salmon · Stall diary",
+          "title": "Salmon · Market gossip",
           "source": "Fish market board",
           "round": 5,
           "media_type": "image/png",
@@ -362,14 +363,14 @@
       },
       "news": [
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "Fish market board",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-00.png"
         },
         {
-          "title": "Cod · Market gossip",
+          "title": "Cod · Stall diary",
           "source": "The Daily Gull",
           "round": 6,
           "media_type": "image/png",
@@ -383,35 +384,35 @@
           "file": "round-06/item-02.txt"
         },
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Market gossip",
           "source": "Fish market board",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-03.txt"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Count sheet",
           "source": "Fish market board",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-04.txt"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Count sheet",
           "source": "The Daily Gull",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-05.png"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "Dock scales",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-06.txt"
         },
         {
-          "title": "Cod · Count sheet",
+          "title": "Cod · Market gossip",
           "source": "Dock scales",
           "round": 6,
           "media_type": "image/png",
@@ -430,14 +431,14 @@
       },
       "news": [
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "The Daily Gull",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-00.png"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "Dock scales",
           "round": 7,
           "media_type": "text/plain",
@@ -451,14 +452,14 @@
           "file": "round-07/item-02.png"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Count sheet",
           "source": "Fish market board",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-03.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Stall diary",
           "source": "Fish market board",
           "round": 7,
           "media_type": "text/plain",
@@ -479,7 +480,7 @@
           "file": "round-07/item-06.txt"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Count sheet",
           "source": "Fish market board",
           "round": 7,
           "media_type": "text/plain",
@@ -498,14 +499,14 @@
       },
       "news": [
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Count sheet",
           "source": "Fish market board",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-00.png"
         },
         {
-          "title": "Salmon · Market gossip",
+          "title": "Salmon · Stall diary",
           "source": "The Daily Gull",
           "round": 8,
           "media_type": "image/png",
@@ -519,21 +520,21 @@
           "file": "round-08/item-02.txt"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "The Daily Gull",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-03.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Market gossip",
           "source": "Dock scales",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-04.png"
         },
         {
-          "title": "Salmon · Market gossip",
+          "title": "Salmon · Stall diary",
           "source": "The Daily Gull",
           "round": 8,
           "media_type": "text/plain",
@@ -547,7 +548,7 @@
           "file": "round-08/item-06.txt"
         },
         {
-          "title": "Salmon · Count sheet",
+          "title": "Salmon · Market gossip",
           "source": "Fish market board",
           "round": 8,
           "media_type": "text/plain",
@@ -566,49 +567,49 @@
       },
       "news": [
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Stall diary",
           "source": "The Daily Gull",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-00.png"
         },
         {
-          "title": "Salmon · Stall diary",
+          "title": "Salmon · Market gossip",
           "source": "The Daily Gull",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-01.txt"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Stall diary",
           "source": "Dock scales",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-02.txt"
         },
         {
-          "title": "Salmon · Count sheet",
+          "title": "Salmon · Stall diary",
           "source": "The Daily Gull",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-03.png"
         },
         {
-          "title": "Tuna · Market gossip",
+          "title": "Tuna · Stall diary",
           "source": "Fish market board",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-04.png"
         },
         {
-          "title": "Cod · Stall diary",
+          "title": "Cod · Count sheet",
           "source": "Fish market board",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-05.txt"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Market gossip",
           "source": "Fish market board",
           "round": 9,
           "media_type": "text/plain",
@@ -634,14 +635,14 @@
       },
       "news": [
         {
-          "title": "Sardines · Market gossip",
+          "title": "Sardines · Stall diary",
           "source": "The Daily Gull",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-00.png"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Market gossip",
           "source": "Dock scales",
           "round": 10,
           "media_type": "image/png",
@@ -669,21 +670,21 @@
           "file": "round-10/item-04.txt"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Count sheet",
           "source": "Fish market board",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-05.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Stall diary",
           "source": "Fish market board",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-06.txt"
         },
         {
-          "title": "Salmon · Stall diary",
+          "title": "Salmon · Market gossip",
           "source": "The Daily Gull",
           "round": 10,
           "media_type": "text/plain",
@@ -702,7 +703,7 @@
       },
       "news": [
         {
-          "title": "Cod · Count sheet",
+          "title": "Cod · Stall diary",
           "source": "Dock scales",
           "round": 11,
           "media_type": "image/png",
@@ -723,35 +724,35 @@
           "file": "round-11/item-02.txt"
         },
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Stall diary",
           "source": "The Daily Gull",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-03.txt"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "Dock scales",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-04.png"
         },
         {
-          "title": "Sardines · Market gossip",
+          "title": "Sardines · Count sheet",
           "source": "Dock scales",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-05.txt"
         },
         {
-          "title": "Herring · Count sheet",
+          "title": "Herring · Stall diary",
           "source": "The Daily Gull",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-06.png"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Count sheet",
           "source": "The Daily Gull",
           "round": 11,
           "media_type": "image/png",
@@ -770,28 +771,28 @@
       },
       "news": [
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Market gossip",
           "source": "Dock scales",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-00.png"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Count sheet",
           "source": "The Daily Gull",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-01.txt"
         },
         {
-          "title": "Herring · Count sheet",
+          "title": "Herring · Stall diary",
           "source": "Dock scales",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-02.png"
         },
         {
-          "title": "Sardines · Market gossip",
+          "title": "Sardines · Stall diary",
           "source": "The Daily Gull",
           "round": 12,
           "media_type": "text/plain",
@@ -805,7 +806,7 @@
           "file": "round-12/item-04.png"
         },
         {
-          "title": "Salmon · Market gossip",
+          "title": "Salmon · Stall diary",
           "source": "Fish market board",
           "round": 12,
           "media_type": "text/plain",
@@ -819,7 +820,7 @@
           "file": "round-12/item-06.txt"
         },
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Stall diary",
           "source": "Fish market board",
           "round": 12,
           "media_type": "image/png",
@@ -838,7 +839,7 @@
       },
       "news": [
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Count sheet",
           "source": "The Daily Gull",
           "round": 13,
           "media_type": "image/png",
@@ -852,7 +853,7 @@
           "file": "round-13/item-01.txt"
         },
         {
-          "title": "Cod · Count sheet",
+          "title": "Cod · Stall diary",
           "source": "The Daily Gull",
           "round": 13,
           "media_type": "image/png",
@@ -887,7 +888,7 @@
           "file": "round-13/item-06.png"
         },
         {
-          "title": "Cod · Market gossip",
+          "title": "Cod · Stall diary",
           "source": "The Daily Gull",
           "round": 13,
           "media_type": "image/png",
@@ -913,14 +914,14 @@
           "file": "round-14/item-00.txt"
         },
         {
-          "title": "Cod · Count sheet",
+          "title": "Cod · Market gossip",
           "source": "The Daily Gull",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-01.png"
         },
         {
-          "title": "Cod · Count sheet",
+          "title": "Cod · Stall diary",
           "source": "Fish market board",
           "round": 14,
           "media_type": "text/plain",
@@ -941,14 +942,14 @@
           "file": "round-14/item-04.png"
         },
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Market gossip",
           "source": "Dock scales",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-05.txt"
         },
         {
-          "title": "Salmon · Stall diary",
+          "title": "Salmon · Market gossip",
           "source": "The Daily Gull",
           "round": 14,
           "media_type": "image/png",
@@ -974,21 +975,21 @@
       },
       "news": [
         {
-          "title": "Cod · Stall diary",
+          "title": "Cod · Market gossip",
           "source": "Fish market board",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-00.png"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "Dock scales",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-01.png"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Market gossip",
           "source": "Fish market board",
           "round": 15,
           "media_type": "text/plain",
@@ -1002,7 +1003,7 @@
           "file": "round-15/item-03.txt"
         },
         {
-          "title": "Cod · Stall diary",
+          "title": "Cod · Count sheet",
           "source": "The Daily Gull",
           "round": 15,
           "media_type": "image/png",
@@ -1016,7 +1017,7 @@
           "file": "round-15/item-05.txt"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Market gossip",
           "source": "Fish market board",
           "round": 15,
           "media_type": "text/plain",
@@ -1042,7 +1043,7 @@
       },
       "news": [
         {
-          "title": "Salmon · Stall diary",
+          "title": "Salmon · Count sheet",
           "source": "Fish market board",
           "round": 16,
           "media_type": "image/png",
@@ -1056,7 +1057,7 @@
           "file": "round-16/item-01.txt"
         },
         {
-          "title": "Sardines · Market gossip",
+          "title": "Sardines · Stall diary",
           "source": "Dock scales",
           "round": 16,
           "media_type": "text/plain",
@@ -1077,7 +1078,7 @@
           "file": "round-16/item-04.png"
         },
         {
-          "title": "Tuna · Market gossip",
+          "title": "Tuna · Stall diary",
           "source": "Fish market board",
           "round": 16,
           "media_type": "text/plain",
@@ -1091,7 +1092,7 @@
           "file": "round-16/item-06.txt"
         },
         {
-          "title": "Cod · Stall diary",
+          "title": "Cod · Market gossip",
           "source": "The Daily Gull",
           "round": 16,
           "media_type": "image/png",
@@ -1110,7 +1111,7 @@
       },
       "news": [
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Stall diary",
           "source": "Fish market board",
           "round": 17,
           "media_type": "image/png",
@@ -1138,14 +1139,14 @@
           "file": "round-17/item-03.png"
         },
         {
-          "title": "Cod · Market gossip",
+          "title": "Cod · Count sheet",
           "source": "Dock scales",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-04.txt"
         },
         {
-          "title": "Salmon · Market gossip",
+          "title": "Salmon · Stall diary",
           "source": "Fish market board",
           "round": 17,
           "media_type": "text/plain",
@@ -1159,7 +1160,7 @@
           "file": "round-17/item-06.png"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Count sheet",
           "source": "Dock scales",
           "round": 17,
           "media_type": "image/png",
@@ -1185,14 +1186,14 @@
           "file": "round-18/item-00.txt"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Count sheet",
           "source": "Fish market board",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-01.txt"
         },
         {
-          "title": "Cod · Count sheet",
+          "title": "Cod · Stall diary",
           "source": "The Daily Gull",
           "round": 18,
           "media_type": "text/plain",
@@ -1206,21 +1207,21 @@
           "file": "round-18/item-03.txt"
         },
         {
-          "title": "Herring · Market gossip",
+          "title": "Herring · Stall diary",
           "source": "Fish market board",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-04.png"
         },
         {
-          "title": "Cod · Market gossip",
+          "title": "Cod · Stall diary",
           "source": "Fish market board",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-05.png"
         },
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Market gossip",
           "source": "Fish market board",
           "round": 18,
           "media_type": "image/png",
@@ -1246,7 +1247,7 @@
       },
       "news": [
         {
-          "title": "Herring · Stall diary",
+          "title": "Herring · Count sheet",
           "source": "Dock scales",
           "round": 19,
           "media_type": "text/plain",
@@ -1260,7 +1261,7 @@
           "file": "round-19/item-01.png"
         },
         {
-          "title": "Salmon · Stall diary",
+          "title": "Salmon · Market gossip",
           "source": "Dock scales",
           "round": 19,
           "media_type": "image/png",
@@ -1274,7 +1275,7 @@
           "file": "round-19/item-03.png"
         },
         {
-          "title": "Salmon · Count sheet",
+          "title": "Salmon · Stall diary",
           "source": "Dock scales",
           "round": 19,
           "media_type": "image/png",
@@ -1321,7 +1322,7 @@
           "file": "round-20/item-00.txt"
         },
         {
-          "title": "Tuna · Count sheet",
+          "title": "Tuna · Stall diary",
           "source": "Fish market board",
           "round": 20,
           "media_type": "image/png",
@@ -1342,7 +1343,7 @@
           "file": "round-20/item-03.txt"
         },
         {
-          "title": "Sardines · Stall diary",
+          "title": "Sardines · Count sheet",
           "source": "Dock scales",
           "round": 20,
           "media_type": "image/png",
@@ -1356,14 +1357,14 @@
           "file": "round-20/item-05.txt"
         },
         {
-          "title": "Sardines · Count sheet",
+          "title": "Sardines · Market gossip",
           "source": "Fish market board",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-06.png"
         },
         {
-          "title": "Tuna · Stall diary",
+          "title": "Tuna · Market gossip",
           "source": "The Daily Gull",
           "round": 20,
           "media_type": "image/png",
