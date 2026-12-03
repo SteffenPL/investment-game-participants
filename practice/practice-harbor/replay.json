@@ -1,0 +1,44 @@
+[
+  {
+    "item": 2,
+    "move_pct": 16.13,
+    "reason": "The certified containers cleared figure was 111 against a plan of 80.",
+    "round": 2,
+    "symbol": "A"
+  },
+  {
+    "item": 1,
+    "move_pct": -20.4,
+    "reason": "The certified containers cleared figure was 78 against a plan of 125.",
+    "round": 5,
+    "symbol": "D"
+  },
+  {
+    "item": 2,
+    "move_pct": 14.84,
+    "reason": "The certified containers cleared figure was 329 against a plan of 240.",
+    "round": 9,
+    "symbol": "E"
+  },
+  {
+    "item": 4,
+    "move_pct": -17.94,
+    "reason": "The certified containers cleared figure was 48 against a plan of 80.",
+    "round": 12,
+    "symbol": "B"
+  },
+  {
+    "item": 6,
+    "move_pct": 19.35,
+    "reason": "The certified containers cleared figure was 172 against a plan of 125.",
+    "round": 16,
+    "symbol": "D"
+  },
+  {
+    "item": 3,
+    "move_pct": -16.06,
+    "reason": "The certified containers cleared figure was 154 against a plan of 240.",
+    "round": 19,
+    "symbol": "C"
+  }
+]

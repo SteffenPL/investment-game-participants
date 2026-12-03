@@ -1,0 +1,1380 @@
+{
+  "market": "Harbor freight",
+  "issuers": {
+    "A": "Quay Line",
+    "B": "Ferry North",
+    "C": "Delta Crane",
+    "D": "Inlet Rail",
+    "E": "Tide Coldstore"
+  },
+  "mandate": "Certified container clearances above plan support freight revenue. Provisional bookings and archived reports do not settle contracts.",
+  "rounds": [
+    {
+      "round": 1,
+      "prices": {
+        "A": 107.46,
+        "B": 120.72,
+        "C": 93.49,
+        "D": 82.88,
+        "E": 95.46
+      },
+      "news": [
+        {
+          "title": "Quay Line · Review docket",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-00.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Operations bulletin",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-01.txt"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-02.txt"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-03.png"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-04.txt"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Operations bulletin",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-05.txt"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-06.png"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Operations bulletin",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "prices": {
+        "A": 108.58,
+        "B": 121.13,
+        "C": 94.31,
+        "D": 83.78,
+        "E": 96.19
+      },
+      "news": [
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Industry wire",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-00.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Operations bulletin",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-01.txt"
+        },
+        {
+          "title": "Quay Line · Review docket",
+          "source": "Operations bulletin",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-02.png"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Industry wire",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-03.txt"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Settlement desk",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-04.png"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Settlement desk",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-05.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Settlement desk",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-06.png"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Operations bulletin",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "prices": {
+        "A": 126.09,
+        "B": 122.23,
+        "C": 95.11,
+        "D": 84.51,
+        "E": 95.66
+      },
+      "news": [
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-00.txt"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-01.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-02.txt"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-03.txt"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-04.txt"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Industry wire",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-05.png"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-06.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "prices": {
+        "A": 125.7,
+        "B": 123.4,
+        "C": 94.1,
+        "D": 85.14,
+        "E": 94.66
+      },
+      "news": [
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Settlement desk",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-00.txt"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-01.png"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-02.txt"
+        },
+        {
+          "title": "Tide Coldstore · Review docket",
+          "source": "Operations bulletin",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-03.png"
+        },
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Settlement desk",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-04.png"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-05.txt"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Industry wire",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-06.txt"
+        },
+        {
+          "title": "Tide Coldstore · Review docket",
+          "source": "Operations bulletin",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "prices": {
+        "A": 126.71,
+        "B": 123.65,
+        "C": 93.54,
+        "D": 84.65,
+        "E": 93.97
+      },
+      "news": [
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Industry wire",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-00.txt"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Settlement desk",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-01.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Industry wire",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-02.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-03.txt"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Settlement desk",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-04.txt"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Industry wire",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-05.png"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-06.txt"
+        },
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Operations bulletin",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "prices": {
+        "A": 127.7,
+        "B": 124.55,
+        "C": 92.56,
+        "D": 67.38,
+        "E": 94.88
+      },
+      "news": [
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Operations bulletin",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-00.png"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Industry wire",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-01.png"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-02.txt"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Operations bulletin",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-03.txt"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Operations bulletin",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-04.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Industry wire",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-05.png"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Settlement desk",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-06.txt"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Settlement desk",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "prices": {
+        "A": 127.61,
+        "B": 125.43,
+        "C": 91.8,
+        "D": 68.12,
+        "E": 94.41
+      },
+      "news": [
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Industry wire",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-00.png"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Settlement desk",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-01.txt"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-02.png"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Operations bulletin",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-03.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-04.txt"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-05.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Industry wire",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-06.txt"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "prices": {
+        "A": 127.55,
+        "B": 125.61,
+        "C": 91.26,
+        "D": 67.61,
+        "E": 93.8
+      },
+      "news": [
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Operations bulletin",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-00.png"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-01.png"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Settlement desk",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-02.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-03.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Settlement desk",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-04.png"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-05.txt"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Settlement desk",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-06.txt"
+        },
+        {
+          "title": "Quay Line · Review docket",
+          "source": "Operations bulletin",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "prices": {
+        "A": 127.82,
+        "B": 126.99,
+        "C": 91.97,
+        "D": 67.94,
+        "E": 93.76
+      },
+      "news": [
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Industry wire",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-00.png"
+        },
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Industry wire",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-01.txt"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-02.txt"
+        },
+        {
+          "title": "Quay Line · Review docket",
+          "source": "Industry wire",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-03.png"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-04.png"
+        },
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Operations bulletin",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-05.txt"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Operations bulletin",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-06.txt"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Operations bulletin",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "prices": {
+        "A": 128.75,
+        "B": 126.27,
+        "C": 91.43,
+        "D": 68.59,
+        "E": 107.67
+      },
+      "news": [
+        {
+          "title": "Inlet Rail · Operations dispatch",
+          "source": "Industry wire",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-00.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Settlement desk",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-01.png"
+        },
+        {
+          "title": "Quay Line · Review docket",
+          "source": "Operations bulletin",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-02.txt"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-03.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Settlement desk",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-04.txt"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Operations bulletin",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-05.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-06.txt"
+        },
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Industry wire",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "prices": {
+        "A": 129.3,
+        "B": 126.23,
+        "C": 92.42,
+        "D": 68.1,
+        "E": 107.86
+      },
+      "news": [
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-00.png"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Industry wire",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-01.txt"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Industry wire",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-02.txt"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Industry wire",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-03.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-04.png"
+        },
+        {
+          "title": "Inlet Rail · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-05.txt"
+        },
+        {
+          "title": "Tide Coldstore · Review docket",
+          "source": "Industry wire",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-06.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Industry wire",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "prices": {
+        "A": 129.84,
+        "B": 125.09,
+        "C": 91.75,
+        "D": 67.88,
+        "E": 108.96
+      },
+      "news": [
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Settlement desk",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-00.png"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Industry wire",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-01.txt"
+        },
+        {
+          "title": "Tide Coldstore · Review docket",
+          "source": "Settlement desk",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-02.png"
+        },
+        {
+          "title": "Inlet Rail · Operations dispatch",
+          "source": "Industry wire",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-03.txt"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Operations bulletin",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-04.png"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-05.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Settlement desk",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-06.txt"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Operations bulletin",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "prices": {
+        "A": 129.72,
+        "B": 102.65,
+        "C": 91.67,
+        "D": 68.43,
+        "E": 108.21
+      },
+      "news": [
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-00.png"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-01.txt"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-02.png"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Operations bulletin",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-03.txt"
+        },
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Operations bulletin",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-04.txt"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-05.txt"
+        },
+        {
+          "title": "Inlet Rail · Operations dispatch",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-06.png"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "prices": {
+        "A": 128.59,
+        "B": 102.65,
+        "C": 91.97,
+        "D": 67.96,
+        "E": 108.13
+      },
+      "news": [
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Industry wire",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-00.txt"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Industry wire",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-01.png"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Operations bulletin",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-02.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Operations bulletin",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-03.png"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Settlement desk",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-04.png"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Settlement desk",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-05.txt"
+        },
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Industry wire",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-06.png"
+        },
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Settlement desk",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "prices": {
+        "A": 127.84,
+        "B": 103.05,
+        "C": 92.29,
+        "D": 67.88,
+        "E": 109.0
+      },
+      "news": [
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Operations bulletin",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-00.png"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Settlement desk",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-01.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-02.txt"
+        },
+        {
+          "title": "Inlet Rail · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-03.txt"
+        },
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Industry wire",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-04.png"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Industry wire",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-05.txt"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-06.txt"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "prices": {
+        "A": 128.85,
+        "B": 103.7,
+        "C": 92.34,
+        "D": 67.57,
+        "E": 108.85
+      },
+      "news": [
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-00.png"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-01.txt"
+        },
+        {
+          "title": "Inlet Rail · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-02.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-03.png"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Industry wire",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-04.png"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-05.txt"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-06.txt"
+        },
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Industry wire",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 17,
+      "prices": {
+        "A": 128.66,
+        "B": 102.78,
+        "C": 93.12,
+        "D": 80.64,
+        "E": 109.11
+      },
+      "news": [
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-00.png"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Industry wire",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-01.txt"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-02.txt"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Industry wire",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-03.png"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-04.txt"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-05.txt"
+        },
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Settlement desk",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-06.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Settlement desk",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 18,
+      "prices": {
+        "A": 129.01,
+        "B": 102.92,
+        "C": 92.49,
+        "D": 80.99,
+        "E": 108.53
+      },
+      "news": [
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-00.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Operations bulletin",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-01.txt"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Industry wire",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-02.txt"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-03.txt"
+        },
+        {
+          "title": "Tide Coldstore · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-04.png"
+        },
+        {
+          "title": "Ferry North · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-05.png"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Operations bulletin",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-06.png"
+        },
+        {
+          "title": "Quay Line · Review docket",
+          "source": "Industry wire",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 19,
+      "prices": {
+        "A": 129.56,
+        "B": 102.83,
+        "C": 92.74,
+        "D": 81.38,
+        "E": 109.28
+      },
+      "news": [
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Settlement desk",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-00.txt"
+        },
+        {
+          "title": "Quay Line · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-01.png"
+        },
+        {
+          "title": "Quay Line · Routine filing",
+          "source": "Settlement desk",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-02.png"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Settlement desk",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-03.png"
+        },
+        {
+          "title": "Quay Line · Review docket",
+          "source": "Settlement desk",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-04.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Operations bulletin",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-05.txt"
+        },
+        {
+          "title": "Ferry North · Routine filing",
+          "source": "Industry wire",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-06.txt"
+        },
+        {
+          "title": "Delta Crane · Operations dispatch",
+          "source": "Industry wire",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 20,
+      "prices": {
+        "A": 128.81,
+        "B": 101.85,
+        "C": 77.85,
+        "D": 81.36,
+        "E": 109.38
+      },
+      "news": [
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Industry wire",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-00.txt"
+        },
+        {
+          "title": "Delta Crane · Review docket",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-01.png"
+        },
+        {
+          "title": "Ferry North · Review docket",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-02.txt"
+        },
+        {
+          "title": "Tide Coldstore · Routine filing",
+          "source": "Industry wire",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-03.txt"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Settlement desk",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-04.png"
+        },
+        {
+          "title": "Inlet Rail · Routine filing",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-05.txt"
+        },
+        {
+          "title": "Inlet Rail · Review docket",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-06.png"
+        },
+        {
+          "title": "Delta Crane · Routine filing",
+          "source": "Industry wire",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-07.png"
+        }
+      ]
+    }
+  ],
+  "closing_prices": {
+    "A": 127.43,
+    "B": 102.06,
+    "C": 76.99,
+    "D": 80.7,
+    "E": 109.19
+  }
+}

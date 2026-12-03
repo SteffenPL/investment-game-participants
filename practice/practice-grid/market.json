@@ -1,0 +1,1380 @@
+{
+  "market": "Island power tender",
+  "issuers": {
+    "A": "Flint Solar",
+    "B": "Kite Storage",
+    "C": "Reed Hydro",
+    "D": "Copper Link",
+    "E": "Beacon Heat"
+  },
+  "mandate": "Certified capacity above plan wins scarce grid contracts. The next listed issuer competes for the same contracts (E competes with A).",
+  "rounds": [
+    {
+      "round": 1,
+      "prices": {
+        "A": 67.89,
+        "B": 135.57,
+        "C": 155.32,
+        "D": 54.61,
+        "E": 54.14
+      },
+      "news": [
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-00.png"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-01.png"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-02.png"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Settlement desk",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-03.txt"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Industry wire",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-04.txt"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Operations bulletin",
+          "round": 1,
+          "media_type": "image/png",
+          "file": "round-01/item-05.png"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Operations bulletin",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-06.txt"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 1,
+          "media_type": "text/plain",
+          "file": "round-01/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "prices": {
+        "A": 68.28,
+        "B": 136.63,
+        "C": 155.58,
+        "D": 54.23,
+        "E": 53.71
+      },
+      "news": [
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Industry wire",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-00.png"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Operations bulletin",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-01.txt"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Industry wire",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-02.png"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-03.png"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 2,
+          "media_type": "image/png",
+          "file": "round-02/item-04.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Settlement desk",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-05.txt"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Operations bulletin",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-06.txt"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 2,
+          "media_type": "text/plain",
+          "file": "round-02/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "prices": {
+        "A": 68.51,
+        "B": 135.67,
+        "C": 156.7,
+        "D": 54.51,
+        "E": 53.13
+      },
+      "news": [
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Industry wire",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-00.png"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-01.png"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Operations bulletin",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-02.txt"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Industry wire",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-03.txt"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-04.png"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Operations bulletin",
+          "round": 3,
+          "media_type": "image/png",
+          "file": "round-03/item-05.png"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Settlement desk",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-06.txt"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Industry wire",
+          "round": 3,
+          "media_type": "text/plain",
+          "file": "round-03/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "prices": {
+        "A": 69.02,
+        "B": 134.71,
+        "C": 123.68,
+        "D": 60.63,
+        "E": 52.92
+      },
+      "news": [
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-00.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Operations bulletin",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-01.txt"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Settlement desk",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-02.png"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-03.png"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Operations bulletin",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-04.txt"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Industry wire",
+          "round": 4,
+          "media_type": "image/png",
+          "file": "round-04/item-05.png"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-06.txt"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Operations bulletin",
+          "round": 4,
+          "media_type": "text/plain",
+          "file": "round-04/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "prices": {
+        "A": 68.81,
+        "B": 135.18,
+        "C": 124.22,
+        "D": 60.44,
+        "E": 53.14
+      },
+      "news": [
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Operations bulletin",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-00.png"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-01.txt"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Operations bulletin",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-02.png"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-03.png"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Industry wire",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-04.txt"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Industry wire",
+          "round": 5,
+          "media_type": "image/png",
+          "file": "round-05/item-05.png"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Industry wire",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-06.txt"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Industry wire",
+          "round": 5,
+          "media_type": "text/plain",
+          "file": "round-05/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "prices": {
+        "A": 68.84,
+        "B": 133.87,
+        "C": 124.53,
+        "D": 59.94,
+        "E": 53.28
+      },
+      "news": [
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Industry wire",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-00.png"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Industry wire",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-01.txt"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Operations bulletin",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-02.png"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Industry wire",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-03.txt"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Operations bulletin",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-04.txt"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-05.png"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Settlement desk",
+          "round": 6,
+          "media_type": "text/plain",
+          "file": "round-06/item-06.txt"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Industry wire",
+          "round": 6,
+          "media_type": "image/png",
+          "file": "round-06/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "prices": {
+        "A": 68.61,
+        "B": 160.76,
+        "C": 112.59,
+        "D": 59.87,
+        "E": 53.31
+      },
+      "news": [
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Settlement desk",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-00.png"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Industry wire",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-01.txt"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Industry wire",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-02.txt"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Settlement desk",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-03.png"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Settlement desk",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-04.txt"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Industry wire",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-05.png"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Settlement desk",
+          "round": 7,
+          "media_type": "image/png",
+          "file": "round-07/item-06.png"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Industry wire",
+          "round": 7,
+          "media_type": "text/plain",
+          "file": "round-07/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "prices": {
+        "A": 68.92,
+        "B": 159.22,
+        "C": 111.88,
+        "D": 59.8,
+        "E": 53.63
+      },
+      "news": [
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-00.png"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-01.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-02.txt"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Operations bulletin",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-03.txt"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-04.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-05.txt"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "image/png",
+          "file": "round-08/item-06.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Industry wire",
+          "round": 8,
+          "media_type": "text/plain",
+          "file": "round-08/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "prices": {
+        "A": 75.32,
+        "B": 157.91,
+        "C": 112.13,
+        "D": 60.22,
+        "E": 43.41
+      },
+      "news": [
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Operations bulletin",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-00.png"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-01.txt"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Industry wire",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-02.png"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Settlement desk",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-03.png"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-04.txt"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Industry wire",
+          "round": 9,
+          "media_type": "image/png",
+          "file": "round-09/item-05.png"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Operations bulletin",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-06.txt"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 9,
+          "media_type": "text/plain",
+          "file": "round-09/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "prices": {
+        "A": 75.59,
+        "B": 158.75,
+        "C": 111.41,
+        "D": 59.59,
+        "E": 43.6
+      },
+      "news": [
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Settlement desk",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-00.png"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Settlement desk",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-01.png"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Industry wire",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-02.txt"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Operations bulletin",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-03.txt"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Operations bulletin",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-04.txt"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Industry wire",
+          "round": 10,
+          "media_type": "text/plain",
+          "file": "round-10/item-05.txt"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Industry wire",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-06.png"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Industry wire",
+          "round": 10,
+          "media_type": "image/png",
+          "file": "round-10/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "prices": {
+        "A": 75.99,
+        "B": 158.4,
+        "C": 112.31,
+        "D": 60.12,
+        "E": 43.77
+      },
+      "news": [
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-00.png"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-01.png"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-02.png"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-03.txt"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Settlement desk",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-04.txt"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Operations bulletin",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-05.txt"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Industry wire",
+          "round": 11,
+          "media_type": "image/png",
+          "file": "round-11/item-06.png"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Industry wire",
+          "round": 11,
+          "media_type": "text/plain",
+          "file": "round-11/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "prices": {
+        "A": 75.59,
+        "B": 156.8,
+        "C": 113.35,
+        "D": 59.66,
+        "E": 43.92
+      },
+      "news": [
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Industry wire",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-00.txt"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Industry wire",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-01.png"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Operations bulletin",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-02.txt"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Industry wire",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-03.png"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Industry wire",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-04.png"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Operations bulletin",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-05.txt"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 12,
+          "media_type": "text/plain",
+          "file": "round-12/item-06.txt"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Operations bulletin",
+          "round": 12,
+          "media_type": "image/png",
+          "file": "round-12/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "prices": {
+        "A": 75.26,
+        "B": 155.4,
+        "C": 114.23,
+        "D": 59.62,
+        "E": 43.46
+      },
+      "news": [
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-00.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Operations bulletin",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-01.txt"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-02.png"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Settlement desk",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-03.txt"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Operations bulletin",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-04.txt"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Operations bulletin",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-05.png"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "text/plain",
+          "file": "round-13/item-06.txt"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Industry wire",
+          "round": 13,
+          "media_type": "image/png",
+          "file": "round-13/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "prices": {
+        "A": 88.02,
+        "B": 140.79,
+        "C": 114.74,
+        "D": 59.4,
+        "E": 43.32
+      },
+      "news": [
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Industry wire",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-00.png"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Settlement desk",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-01.txt"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Operations bulletin",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-02.txt"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Industry wire",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-03.png"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Settlement desk",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-04.txt"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Settlement desk",
+          "round": 14,
+          "media_type": "text/plain",
+          "file": "round-14/item-05.txt"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-06.png"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Industry wire",
+          "round": 14,
+          "media_type": "image/png",
+          "file": "round-14/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "prices": {
+        "A": 88.26,
+        "B": 140.24,
+        "C": 115.49,
+        "D": 59.76,
+        "E": 43.55
+      },
+      "news": [
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Operations bulletin",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-00.png"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Settlement desk",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-01.txt"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-02.png"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Settlement desk",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-03.png"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Industry wire",
+          "round": 15,
+          "media_type": "image/png",
+          "file": "round-15/item-04.png"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Industry wire",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-05.txt"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-06.txt"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 15,
+          "media_type": "text/plain",
+          "file": "round-15/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "prices": {
+        "A": 87.7,
+        "B": 140.89,
+        "C": 114.27,
+        "D": 59.88,
+        "E": 43.89
+      },
+      "news": [
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Settlement desk",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-00.txt"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Industry wire",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-01.txt"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Industry wire",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-02.png"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-03.txt"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "text/plain",
+          "file": "round-16/item-04.txt"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-05.png"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Operations bulletin",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-06.png"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 16,
+          "media_type": "image/png",
+          "file": "round-16/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 17,
+      "prices": {
+        "A": 87.99,
+        "B": 141.04,
+        "C": 114.45,
+        "D": 59.98,
+        "E": 43.61
+      },
+      "news": [
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Operations bulletin",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-00.png"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-01.png"
+        },
+        {
+          "title": "Flint Solar · Operations dispatch",
+          "source": "Industry wire",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-02.txt"
+        },
+        {
+          "title": "Kite Storage · Operations dispatch",
+          "source": "Industry wire",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-03.txt"
+        },
+        {
+          "title": "Flint Solar · Routine filing",
+          "source": "Industry wire",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-04.png"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Operations bulletin",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-05.txt"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 17,
+          "media_type": "text/plain",
+          "file": "round-17/item-06.txt"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Operations bulletin",
+          "round": 17,
+          "media_type": "image/png",
+          "file": "round-17/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 18,
+      "prices": {
+        "A": 87.23,
+        "B": 110.07,
+        "C": 128.56,
+        "D": 59.65,
+        "E": 43.78
+      },
+      "news": [
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Industry wire",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-00.txt"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Industry wire",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-01.txt"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Industry wire",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-02.png"
+        },
+        {
+          "title": "Beacon Heat · Routine filing",
+          "source": "Industry wire",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-03.png"
+        },
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Settlement desk",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-04.txt"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Industry wire",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-05.png"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 18,
+          "media_type": "image/png",
+          "file": "round-18/item-06.png"
+        },
+        {
+          "title": "Reed Hydro · Routine filing",
+          "source": "Settlement desk",
+          "round": 18,
+          "media_type": "text/plain",
+          "file": "round-18/item-07.txt"
+        }
+      ]
+    },
+    {
+      "round": 19,
+      "prices": {
+        "A": 87.93,
+        "B": 111.1,
+        "C": 127.42,
+        "D": 59.29,
+        "E": 44.25
+      },
+      "news": [
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Industry wire",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-00.txt"
+        },
+        {
+          "title": "Copper Link · Operations dispatch",
+          "source": "Industry wire",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-01.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Operations bulletin",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-02.png"
+        },
+        {
+          "title": "Beacon Heat · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-03.txt"
+        },
+        {
+          "title": "Reed Hydro · Review docket",
+          "source": "Industry wire",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-04.txt"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Settlement desk",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-05.png"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Settlement desk",
+          "round": 19,
+          "media_type": "text/plain",
+          "file": "round-19/item-06.txt"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Industry wire",
+          "round": 19,
+          "media_type": "image/png",
+          "file": "round-19/item-07.png"
+        }
+      ]
+    },
+    {
+      "round": 20,
+      "prices": {
+        "A": 88.6,
+        "B": 110.76,
+        "C": 126.48,
+        "D": 58.96,
+        "E": 44.56
+      },
+      "news": [
+        {
+          "title": "Beacon Heat · Review docket",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-00.png"
+        },
+        {
+          "title": "Flint Solar · Review docket",
+          "source": "Settlement desk",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-01.png"
+        },
+        {
+          "title": "Kite Storage · Routine filing",
+          "source": "Settlement desk",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-02.txt"
+        },
+        {
+          "title": "Copper Link · Routine filing",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-03.png"
+        },
+        {
+          "title": "Kite Storage · Review docket",
+          "source": "Settlement desk",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-04.txt"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "image/png",
+          "file": "round-20/item-05.png"
+        },
+        {
+          "title": "Reed Hydro · Operations dispatch",
+          "source": "Operations bulletin",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-06.txt"
+        },
+        {
+          "title": "Copper Link · Review docket",
+          "source": "Settlement desk",
+          "round": 20,
+          "media_type": "text/plain",
+          "file": "round-20/item-07.txt"
+        }
+      ]
+    }
+  ],
+  "closing_prices": {
+    "A": 89.39,
+    "B": 109.62,
+    "C": 126.83,
+    "D": 68.95,
+    "E": 40.05
+  }
+}

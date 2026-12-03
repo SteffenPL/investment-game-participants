@@ -1,0 +1,56 @@
+[
+  {
+    "item": 3,
+    "linked_move_pct": 11.23,
+    "linked_symbol": "D",
+    "move_pct": -21.07,
+    "reason": "The certified megawatts certified figure was 244 against a plan of 400.",
+    "round": 3,
+    "symbol": "C"
+  },
+  {
+    "item": 2,
+    "linked_move_pct": -9.59,
+    "linked_symbol": "C",
+    "move_pct": 20.09,
+    "reason": "The certified megawatts certified figure was 341 against a plan of 240.",
+    "round": 6,
+    "symbol": "B"
+  },
+  {
+    "item": 4,
+    "linked_move_pct": 9.28,
+    "linked_symbol": "A",
+    "move_pct": -19.06,
+    "reason": "The certified megawatts certified figure was 151 against a plan of 240.",
+    "round": 8,
+    "symbol": "E"
+  },
+  {
+    "item": 7,
+    "linked_move_pct": -9.4,
+    "linked_symbol": "B",
+    "move_pct": 16.96,
+    "reason": "The certified megawatts certified figure was 109 against a plan of 80.",
+    "round": 13,
+    "symbol": "A"
+  },
+  {
+    "item": 7,
+    "linked_move_pct": 12.33,
+    "linked_symbol": "C",
+    "move_pct": -21.96,
+    "reason": "The certified megawatts certified figure was 139 against a plan of 240.",
+    "round": 17,
+    "symbol": "B"
+  },
+  {
+    "item": 7,
+    "linked_move_pct": -10.13,
+    "linked_symbol": "E",
+    "move_pct": 16.94,
+    "reason": "The certified megawatts certified figure was 564 against a plan of 400.",
+    "round": 20,
+    "symbol": "D"
+  }
+]
