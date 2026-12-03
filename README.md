@@ -38,6 +38,12 @@ Each archive contains the exact opening prices and eight documents released in e
 | Harbor freight | [Market index](practice/practice-harbor/market.json) | [Round 1](practice/practice-harbor/round-01/) | [Replay](practice/practice-harbor/replay.json) |
 | Island power tender | [Market index](practice/practice-grid/market.json) | [Round 1](practice/practice-grid/round-01/) | [Replay](practice/practice-grid/replay.json) |
 
+The power tender's first round includes this chart and this scanned filing. Both arrive as PNGs through the same news API. Use the market mandate to interpret the reported figures.
+
+| Capacity chart | Scanned filing |
+| --- | --- |
+| ![Beacon Heat capacity chart](practice/practice-grid/round-01/item-00.png) | ![Flint Solar notice](practice/practice-grid/round-01/item-01.png) |
+
 ![Completed island power practice run showing Flint Solar's prices, trade markers, and fills](images/practice-grid.png)
 
 *The same example trades face a different price path in the power tender. The markers show execution prices. The line continues to the closing valuation after the last decision.*
