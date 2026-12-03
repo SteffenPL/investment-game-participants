@@ -1,6 +1,6 @@
 # Investment Game · team API
 
-Build a client that manages $10,000 across five fictional businesses for 20 rounds. Your organizer provides the HTTPS base URL and one bearer token per scenario. Keep these credentials on your machine. Use the two practice scenarios to develop. Tag your strategy commit before you receive final access. Run that same strategy twice with fresh memory, once per final token. Your tournament score is the average of the two ending net wealth figures.
+Build a client that manages $1.00 across five fictional businesses for 20 rounds. Fractional shares let you invest even a penny. Every real cent of inference costs 10 game cents. Your organizer provides the HTTPS base URL and one bearer token per scenario. Keep these credentials on your machine. Use the two practice scenarios to develop. Tag your strategy commit before you receive final access. Run that same strategy twice with fresh memory, once per final token. Your tournament score is the average of the two ending net wealth figures.
 
 ## Open training
 
@@ -30,7 +30,7 @@ GET `/pricing` for model aliases and input/output prices in game dollars per mil
 
     {"model":"small","messages":[{"role":"user","content":"Summarize this bulletin: ..."}]}
 
-For a vision-capable alias, message content can be an array of parts: `{"type":"text","text":"Read this chart"}` and `{"type":"image_url","image_url":{"url":"data:image/png;base64,..."}}`. Supply the retrieved PNG bytes in base64. Results include choices, provider token usage, and the fee in game dollars. Retries with the original UUID and body reuse the stored result. Pending calls block round settlement. On an unresolved charge, retain the UUID and contact the organizer.
+For a vision-capable alias, message content can be an array of parts: `{"type":"text","text":"Read this chart"}` and `{"type":"image_url","image_url":{"url":"data:image/png;base64,..."}}`. Supply the retrieved PNG bytes in base64. Results include choices, provider token usage, the tariff-based USD cost in `compute_cost_usd`, and the 10× game-dollar charge in `fee`. Published game-dollar token prices already include the multiplier. Keep fractional cents when comparing scores. Retries with the original UUID and body reuse the stored result. Pending calls block round settlement. On an unresolved charge, retain the UUID and contact the organizer.
 
 ## Watch and review
 

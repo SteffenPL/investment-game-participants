@@ -7,7 +7,9 @@
     "D": "Corn",
     "E": "Mushrooms"
   },
-  "mandate": "Buy shares in five food stalls competing for lunch money. A big win for one stall takes diners from the next stall on the menu: Pork, Chicken, Beef, Corn, Mushrooms, then back to Pork. Check today's final plate count.",
+  "mandate": "Buy shares in five food stalls competing for lunch money. A big win for one stall takes diners from the next stall on the menu: Pork, Chicken, Beef, Corn, Mushrooms, then back to Pork. Check today's final plate count. Your first dollar buys fractional shares in any stall. Every 1¢ of model use costs 10¢ of your score.",
+  "starting_cash": 1.0,
+  "compute_fee_multiplier": 10,
   "rounds": [
     {
       "round": 1,

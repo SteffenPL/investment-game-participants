@@ -1,6 +1,6 @@
 # Investment Game
 
-You have **$10,000 and 20 rounds**. Buy shares in five stalls. Reading the news is free. Asking a model what it means comes out of your score.
+**Invest your first dollar.** Start with $1.00, buy fractional shares in five stalls, and play 20 rounds. Reading the news is free. Every **1¢ of model use costs 10¢** of your final score.
 
 [Play the Fish Market](https://investment-game.exe.xyz/?play=practice-harbor) · [Play the Great Grill-Off](https://investment-game.exe.xyz/?play=practice-grid)
 

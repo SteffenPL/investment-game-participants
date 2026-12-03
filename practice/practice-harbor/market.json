@@ -7,7 +7,9 @@
     "D": "Sardines",
     "E": "Herring"
   },
-  "mandate": "Buy shares in five fish stalls. A big sale beats the stall's forecast and helps its share price. Look for today's final count. A seagull's guess is still a guess.",
+  "mandate": "Buy shares in five fish stalls. A big sale beats the stall's forecast and helps its share price. Look for today's final count. A seagull's guess is still a guess. Your first dollar buys fractional shares in any stall. Every 1¢ of model use costs 10¢ of your score.",
+  "starting_cash": 1.0,
+  "compute_fee_multiplier": 10,
   "rounds": [
     {
       "round": 1,
