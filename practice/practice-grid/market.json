@@ -1,13 +1,13 @@
 {
-  "market": "Island power tender",
+  "market": "The Great Grill-Off",
   "issuers": {
-    "A": "Flint Solar",
-    "B": "Kite Storage",
-    "C": "Reed Hydro",
-    "D": "Copper Link",
-    "E": "Beacon Heat"
+    "A": "Pork",
+    "B": "Chicken",
+    "C": "Beef",
+    "D": "Corn",
+    "E": "Mushrooms"
   },
-  "mandate": "Certified capacity above plan wins scarce grid contracts. The next listed issuer competes for the same contracts (E competes with A).",
+  "mandate": "Buy shares in five food stalls competing for lunch money. A big win for one stall takes diners from the next stall on the menu: Pork, Chicken, Beef, Corn, Mushrooms, then back to Pork. Check today's final plate count.",
   "rounds": [
     {
       "round": 1,
@@ -20,57 +20,57 @@
       },
       "news": [
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Industry wire",
+          "title": "Mushrooms · Stall diary",
+          "source": "The Sizzling Times",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-00.png"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Industry wire",
+          "title": "Pork · Stall diary",
+          "source": "The Sizzling Times",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-01.png"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Industry wire",
+          "title": "Mushrooms · Count sheet",
+          "source": "The Sizzling Times",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-02.png"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Settlement desk",
+          "title": "Chicken · Stall diary",
+          "source": "Ticket booth",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-03.txt"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Mushrooms · Market gossip",
+          "source": "The Sizzling Times",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-04.txt"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Stall diary",
+          "source": "The lunch queue",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-05.png"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Operations bulletin",
+          "title": "Corn · Count sheet",
+          "source": "The lunch queue",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-06.txt"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Chicken · Market gossip",
+          "source": "Ticket booth",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-07.txt"
@@ -88,57 +88,57 @@
       },
       "news": [
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Industry wire",
+          "title": "Mushrooms · Stall diary",
+          "source": "The Sizzling Times",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-00.png"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Operations bulletin",
+          "title": "Chicken · Count sheet",
+          "source": "The lunch queue",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-01.txt"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Pork · Market gossip",
+          "source": "The Sizzling Times",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-02.png"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Beef · Market gossip",
+          "source": "The lunch queue",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-03.png"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Pork · Market gossip",
+          "source": "Ticket booth",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-04.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Settlement desk",
+          "title": "Pork · Count sheet",
+          "source": "Ticket booth",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-05.txt"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Corn · Stall diary",
+          "source": "The lunch queue",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-06.txt"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Corn · Market gossip",
+          "source": "The lunch queue",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-07.txt"
@@ -156,57 +156,57 @@
       },
       "news": [
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Industry wire",
+          "title": "Mushrooms · Stall diary",
+          "source": "The Sizzling Times",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-00.png"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Pork · Market gossip",
+          "source": "The lunch queue",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-01.png"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Operations bulletin",
+          "title": "Chicken · Count sheet",
+          "source": "The lunch queue",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-02.txt"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Industry wire",
+          "title": "Beef · Count sheet",
+          "source": "The Sizzling Times",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-03.txt"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Corn · Market gossip",
+          "source": "The lunch queue",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-04.png"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Stall diary",
+          "source": "The lunch queue",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-05.png"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Settlement desk",
+          "title": "Corn · Stall diary",
+          "source": "Ticket booth",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-06.txt"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Industry wire",
+          "title": "Corn · Count sheet",
+          "source": "The Sizzling Times",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-07.txt"
@@ -224,57 +224,57 @@
       },
       "news": [
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Chicken · Market gossip",
+          "source": "The lunch queue",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-00.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Operations bulletin",
+          "title": "Pork · Count sheet",
+          "source": "The lunch queue",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-01.txt"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Settlement desk",
+          "title": "Pork · Count sheet",
+          "source": "Ticket booth",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-02.png"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Corn · Market gossip",
+          "source": "Ticket booth",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-03.png"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Operations bulletin",
+          "title": "Beef · Count sheet",
+          "source": "The lunch queue",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-04.txt"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Corn · Market gossip",
+          "source": "The Sizzling Times",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-05.png"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Chicken · Market gossip",
+          "source": "Ticket booth",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-06.txt"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Beef · Stall diary",
+          "source": "The lunch queue",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-07.txt"
@@ -292,57 +292,57 @@
       },
       "news": [
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Operations bulletin",
+          "title": "Pork · Count sheet",
+          "source": "The lunch queue",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-00.png"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Beef · Market gossip",
+          "source": "The lunch queue",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-01.txt"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Beef · Stall diary",
+          "source": "The lunch queue",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-02.png"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Chicken · Market gossip",
+          "source": "Ticket booth",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-03.png"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Industry wire",
+          "title": "Mushrooms · Stall diary",
+          "source": "The Sizzling Times",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-04.txt"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Chicken · Market gossip",
+          "source": "The Sizzling Times",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-05.png"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Industry wire",
+          "title": "Chicken · Count sheet",
+          "source": "The Sizzling Times",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-06.txt"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Industry wire",
+          "title": "Mushrooms · Stall diary",
+          "source": "The Sizzling Times",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-07.txt"
@@ -360,57 +360,57 @@
       },
       "news": [
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Industry wire",
+          "title": "Mushrooms · Count sheet",
+          "source": "The Sizzling Times",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-00.png"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Industry wire",
+          "title": "Beef · Count sheet",
+          "source": "The Sizzling Times",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-01.txt"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Operations bulletin",
+          "title": "Chicken · Count sheet",
+          "source": "The lunch queue",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-02.png"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Industry wire",
+          "title": "Chicken · Count sheet",
+          "source": "The Sizzling Times",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-03.txt"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Operations bulletin",
+          "title": "Pork · Count sheet",
+          "source": "The lunch queue",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-04.txt"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Chicken · Market gossip",
+          "source": "The lunch queue",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-05.png"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Settlement desk",
+          "title": "Corn · Count sheet",
+          "source": "Ticket booth",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-06.txt"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Industry wire",
+          "title": "Corn · Count sheet",
+          "source": "The Sizzling Times",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-07.png"
@@ -428,57 +428,57 @@
       },
       "news": [
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Settlement desk",
+          "title": "Mushrooms · Stall diary",
+          "source": "Ticket booth",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-00.png"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Industry wire",
+          "title": "Chicken · Count sheet",
+          "source": "The Sizzling Times",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-01.txt"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Industry wire",
+          "title": "Beef · Count sheet",
+          "source": "The Sizzling Times",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-02.txt"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Settlement desk",
+          "title": "Corn · Stall diary",
+          "source": "Ticket booth",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-03.png"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Settlement desk",
+          "title": "Mushrooms · Stall diary",
+          "source": "Ticket booth",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-04.txt"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Beef · Market gossip",
+          "source": "The Sizzling Times",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-05.png"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Settlement desk",
+          "title": "Beef · Stall diary",
+          "source": "Ticket booth",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-06.png"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Industry wire",
+          "title": "Chicken · Stall diary",
+          "source": "The Sizzling Times",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-07.txt"
@@ -496,57 +496,57 @@
       },
       "news": [
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Pork · Market gossip",
+          "source": "Ticket booth",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-00.png"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Chicken · Market gossip",
+          "source": "The Sizzling Times",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-01.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Industry wire",
+          "title": "Pork · Count sheet",
+          "source": "The Sizzling Times",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-02.txt"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Pork · Stall diary",
+          "source": "The lunch queue",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-03.txt"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Industry wire",
+          "title": "Mushrooms · Count sheet",
+          "source": "The Sizzling Times",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-04.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Industry wire",
+          "title": "Pork · Count sheet",
+          "source": "The Sizzling Times",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-05.txt"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Industry wire",
+          "title": "Chicken · Stall diary",
+          "source": "The Sizzling Times",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-06.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Industry wire",
+          "title": "Pork · Count sheet",
+          "source": "The Sizzling Times",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-07.txt"
@@ -564,57 +564,57 @@
       },
       "news": [
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Operations bulletin",
+          "title": "Chicken · Count sheet",
+          "source": "The lunch queue",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-00.png"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Corn · Market gossip",
+          "source": "The lunch queue",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-01.txt"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Industry wire",
+          "title": "Corn · Stall diary",
+          "source": "The Sizzling Times",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-02.png"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Settlement desk",
+          "title": "Pork · Stall diary",
+          "source": "Ticket booth",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-03.png"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Chicken · Market gossip",
+          "source": "Ticket booth",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-04.txt"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Industry wire",
+          "title": "Corn · Count sheet",
+          "source": "The Sizzling Times",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-05.png"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Stall diary",
+          "source": "The lunch queue",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-06.txt"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Beef · Market gossip",
+          "source": "Ticket booth",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-07.txt"
@@ -632,57 +632,57 @@
       },
       "news": [
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Settlement desk",
+          "title": "Beef · Count sheet",
+          "source": "Ticket booth",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-00.png"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Settlement desk",
+          "title": "Beef · Stall diary",
+          "source": "Ticket booth",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-01.png"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Industry wire",
+          "title": "Chicken · Stall diary",
+          "source": "The Sizzling Times",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-02.txt"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Chicken · Stall diary",
+          "source": "The lunch queue",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-03.txt"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Beef · Stall diary",
+          "source": "The lunch queue",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-04.txt"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Beef · Market gossip",
+          "source": "The Sizzling Times",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-05.txt"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Industry wire",
+          "title": "Mushrooms · Count sheet",
+          "source": "The Sizzling Times",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-06.png"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Industry wire",
+          "title": "Beef · Count sheet",
+          "source": "The Sizzling Times",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-07.png"
@@ -700,57 +700,57 @@
       },
       "news": [
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Settlement desk",
+          "title": "Corn · Stall diary",
+          "source": "Ticket booth",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-00.png"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Beef · Market gossip",
+          "source": "Ticket booth",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-01.png"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Corn · Market gossip",
+          "source": "Ticket booth",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-02.png"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Chicken · Market gossip",
+          "source": "Ticket booth",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-03.txt"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Settlement desk",
+          "title": "Pork · Stall diary",
+          "source": "Ticket booth",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-04.txt"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Operations bulletin",
+          "title": "Beef · Count sheet",
+          "source": "The lunch queue",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-05.txt"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Industry wire",
+          "title": "Corn · Stall diary",
+          "source": "The Sizzling Times",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-06.png"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Mushrooms · Market gossip",
+          "source": "The Sizzling Times",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-07.txt"
@@ -768,57 +768,57 @@
       },
       "news": [
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Industry wire",
+          "title": "Pork · Stall diary",
+          "source": "The Sizzling Times",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-00.txt"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Industry wire",
+          "title": "Beef · Stall diary",
+          "source": "The Sizzling Times",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-01.png"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Beef · Stall diary",
+          "source": "The lunch queue",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-02.txt"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Industry wire",
+          "title": "Chicken · Stall diary",
+          "source": "The Sizzling Times",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-03.png"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Industry wire",
+          "title": "Beef · Count sheet",
+          "source": "The Sizzling Times",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-04.png"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Operations bulletin",
+          "title": "Corn · Count sheet",
+          "source": "The lunch queue",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-05.txt"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Chicken · Market gossip",
+          "source": "The lunch queue",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-06.txt"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Corn · Stall diary",
+          "source": "The lunch queue",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-07.png"
@@ -836,57 +836,57 @@
       },
       "news": [
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Industry wire",
+          "title": "Beef · Stall diary",
+          "source": "The Sizzling Times",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-00.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Operations bulletin",
+          "title": "Pork · Count sheet",
+          "source": "The lunch queue",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-01.txt"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Industry wire",
+          "title": "Chicken · Stall diary",
+          "source": "The Sizzling Times",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-02.png"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Settlement desk",
+          "title": "Pork · Stall diary",
+          "source": "Ticket booth",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-03.txt"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Operations bulletin",
+          "title": "Chicken · Count sheet",
+          "source": "The lunch queue",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-04.txt"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Operations bulletin",
+          "title": "Chicken · Count sheet",
+          "source": "The lunch queue",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-05.png"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Industry wire",
+          "title": "Beef · Stall diary",
+          "source": "The Sizzling Times",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-06.txt"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Pork · Market gossip",
+          "source": "The Sizzling Times",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-07.png"
@@ -904,57 +904,57 @@
       },
       "news": [
         {
-          "title": "Copper Link · Review docket",
-          "source": "Industry wire",
+          "title": "Corn · Count sheet",
+          "source": "The Sizzling Times",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-00.png"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Settlement desk",
+          "title": "Mushrooms · Stall diary",
+          "source": "Ticket booth",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-01.txt"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Count sheet",
+          "source": "The lunch queue",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-02.txt"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Industry wire",
+          "title": "Pork · Count sheet",
+          "source": "The Sizzling Times",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-03.png"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Settlement desk",
+          "title": "Pork · Stall diary",
+          "source": "Ticket booth",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-04.txt"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Settlement desk",
+          "title": "Mushrooms · Count sheet",
+          "source": "Ticket booth",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-05.txt"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Pork · Market gossip",
+          "source": "The lunch queue",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-06.png"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Mushrooms · Market gossip",
+          "source": "The Sizzling Times",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-07.png"
@@ -972,57 +972,57 @@
       },
       "news": [
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Chicken · Stall diary",
+          "source": "The lunch queue",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-00.png"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Settlement desk",
+          "title": "Mushrooms · Count sheet",
+          "source": "Ticket booth",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-01.txt"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Market gossip",
+          "source": "The lunch queue",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-02.png"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Settlement desk",
+          "title": "Mushrooms · Count sheet",
+          "source": "Ticket booth",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-03.png"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Mushrooms · Market gossip",
+          "source": "The Sizzling Times",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-04.png"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Pork · Market gossip",
+          "source": "The Sizzling Times",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-05.txt"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Pork · Market gossip",
+          "source": "Ticket booth",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-06.txt"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Market gossip",
+          "source": "The lunch queue",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-07.txt"
@@ -1040,57 +1040,57 @@
       },
       "news": [
         {
-          "title": "Copper Link · Review docket",
-          "source": "Settlement desk",
+          "title": "Corn · Count sheet",
+          "source": "Ticket booth",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-00.txt"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Industry wire",
+          "title": "Pork · Count sheet",
+          "source": "The Sizzling Times",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-01.txt"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Industry wire",
+          "title": "Pork · Stall diary",
+          "source": "The Sizzling Times",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-02.png"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Corn · Stall diary",
+          "source": "The lunch queue",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-03.txt"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Beef · Market gossip",
+          "source": "The lunch queue",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-04.txt"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Market gossip",
+          "source": "The lunch queue",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-05.png"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Beef · Stall diary",
+          "source": "The lunch queue",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-06.png"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Chicken · Market gossip",
+          "source": "Ticket booth",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-07.png"
@@ -1108,57 +1108,57 @@
       },
       "news": [
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Count sheet",
+          "source": "The lunch queue",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-00.png"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Pork · Market gossip",
+          "source": "Ticket booth",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-01.png"
         },
         {
-          "title": "Flint Solar · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Pork · Market gossip",
+          "source": "The Sizzling Times",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-02.txt"
         },
         {
-          "title": "Kite Storage · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Chicken · Market gossip",
+          "source": "The Sizzling Times",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-03.txt"
         },
         {
-          "title": "Flint Solar · Routine filing",
-          "source": "Industry wire",
+          "title": "Pork · Stall diary",
+          "source": "The Sizzling Times",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-04.png"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Count sheet",
+          "source": "The lunch queue",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-05.txt"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Beef · Market gossip",
+          "source": "Ticket booth",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-06.txt"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Operations bulletin",
+          "title": "Chicken · Count sheet",
+          "source": "The lunch queue",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-07.png"
@@ -1176,57 +1176,57 @@
       },
       "news": [
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Industry wire",
+          "title": "Beef · Count sheet",
+          "source": "The Sizzling Times",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-00.txt"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Industry wire",
+          "title": "Corn · Count sheet",
+          "source": "The Sizzling Times",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-01.txt"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Industry wire",
+          "title": "Pork · Count sheet",
+          "source": "The Sizzling Times",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-02.png"
         },
         {
-          "title": "Beacon Heat · Routine filing",
-          "source": "Industry wire",
+          "title": "Mushrooms · Stall diary",
+          "source": "The Sizzling Times",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-03.png"
         },
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Settlement desk",
+          "title": "Mushrooms · Count sheet",
+          "source": "Ticket booth",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-04.txt"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Industry wire",
+          "title": "Corn · Count sheet",
+          "source": "The Sizzling Times",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-05.png"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Corn · Market gossip",
+          "source": "Ticket booth",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-06.png"
         },
         {
-          "title": "Reed Hydro · Routine filing",
-          "source": "Settlement desk",
+          "title": "Beef · Stall diary",
+          "source": "Ticket booth",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-07.txt"
@@ -1244,57 +1244,57 @@
       },
       "news": [
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Beef · Market gossip",
+          "source": "The Sizzling Times",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-00.txt"
         },
         {
-          "title": "Copper Link · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Corn · Market gossip",
+          "source": "The Sizzling Times",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-01.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Operations bulletin",
+          "title": "Pork · Count sheet",
+          "source": "The lunch queue",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-02.png"
         },
         {
-          "title": "Beacon Heat · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Market gossip",
+          "source": "The lunch queue",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-03.txt"
         },
         {
-          "title": "Reed Hydro · Review docket",
-          "source": "Industry wire",
+          "title": "Beef · Count sheet",
+          "source": "The Sizzling Times",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-04.txt"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Beef · Market gossip",
+          "source": "Ticket booth",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-05.png"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Settlement desk",
+          "title": "Corn · Count sheet",
+          "source": "Ticket booth",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-06.txt"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Beef · Market gossip",
+          "source": "The Sizzling Times",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-07.png"
@@ -1312,57 +1312,57 @@
       },
       "news": [
         {
-          "title": "Beacon Heat · Review docket",
-          "source": "Operations bulletin",
+          "title": "Mushrooms · Count sheet",
+          "source": "The lunch queue",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-00.png"
         },
         {
-          "title": "Flint Solar · Review docket",
-          "source": "Settlement desk",
+          "title": "Pork · Count sheet",
+          "source": "Ticket booth",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-01.png"
         },
         {
-          "title": "Kite Storage · Routine filing",
-          "source": "Settlement desk",
+          "title": "Chicken · Stall diary",
+          "source": "Ticket booth",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-02.txt"
         },
         {
-          "title": "Copper Link · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Corn · Stall diary",
+          "source": "The lunch queue",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-03.png"
         },
         {
-          "title": "Kite Storage · Review docket",
-          "source": "Settlement desk",
+          "title": "Chicken · Count sheet",
+          "source": "Ticket booth",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-04.txt"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Operations bulletin",
+          "title": "Corn · Count sheet",
+          "source": "The lunch queue",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-05.png"
         },
         {
-          "title": "Reed Hydro · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Beef · Market gossip",
+          "source": "The lunch queue",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-06.txt"
         },
         {
-          "title": "Copper Link · Review docket",
-          "source": "Settlement desk",
+          "title": "Corn · Count sheet",
+          "source": "Ticket booth",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-07.txt"

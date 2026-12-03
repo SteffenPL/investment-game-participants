@@ -4,7 +4,7 @@
     "linked_move_pct": 11.23,
     "linked_symbol": "D",
     "move_pct": -21.07,
-    "reason": "The certified megawatts certified figure was 244 against a plan of 400.",
+    "reason": "Beef: 244 plates sold, compared with 400 expected.",
     "round": 3,
     "symbol": "C"
   },
@@ -13,7 +13,7 @@
     "linked_move_pct": -9.59,
     "linked_symbol": "C",
     "move_pct": 20.09,
-    "reason": "The certified megawatts certified figure was 341 against a plan of 240.",
+    "reason": "Chicken: 341 plates sold, compared with 240 expected.",
     "round": 6,
     "symbol": "B"
   },
@@ -22,7 +22,7 @@
     "linked_move_pct": 9.28,
     "linked_symbol": "A",
     "move_pct": -19.06,
-    "reason": "The certified megawatts certified figure was 151 against a plan of 240.",
+    "reason": "Mushrooms: 151 plates sold, compared with 240 expected.",
     "round": 8,
     "symbol": "E"
   },
@@ -31,7 +31,7 @@
     "linked_move_pct": -9.4,
     "linked_symbol": "B",
     "move_pct": 16.96,
-    "reason": "The certified megawatts certified figure was 109 against a plan of 80.",
+    "reason": "Pork: 109 plates sold, compared with 80 expected.",
     "round": 13,
     "symbol": "A"
   },
@@ -40,7 +40,7 @@
     "linked_move_pct": 12.33,
     "linked_symbol": "C",
     "move_pct": -21.96,
-    "reason": "The certified megawatts certified figure was 139 against a plan of 240.",
+    "reason": "Chicken: 139 plates sold, compared with 240 expected.",
     "round": 17,
     "symbol": "B"
   },
@@ -49,7 +49,7 @@
     "linked_move_pct": -10.13,
     "linked_symbol": "E",
     "move_pct": 16.94,
-    "reason": "The certified megawatts certified figure was 564 against a plan of 400.",
+    "reason": "Corn: 564 plates sold, compared with 400 expected.",
     "round": 20,
     "symbol": "D"
   }

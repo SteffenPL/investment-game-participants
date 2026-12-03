@@ -1,6 +1,6 @@
 # Investment Game · team API
 
-Build a client that manages $10,000 across five fictional equities for 20 rounds. Your organizer provides the HTTPS base URL and one bearer token per scenario. Keep these credentials on your machine. Use the two practice scenarios to develop. Tag your strategy commit before you receive final access. Run that same strategy twice with fresh memory, once per final token. Your tournament score is the average of the two ending net wealth figures.
+Build a client that manages $10,000 across five fictional businesses for 20 rounds. Your organizer provides the HTTPS base URL and one bearer token per scenario. Keep these credentials on your machine. Use the two practice scenarios to develop. Tag your strategy commit before you receive final access. Run that same strategy twice with fresh memory, once per final token. Your tournament score is the average of the two ending net wealth figures.
 
 ## Play a round
 
@@ -8,7 +8,7 @@ All paths below are relative to the base URL. Send the scenario credential in th
 
     curl -X POST -H "Authorization: Bearer $SCENARIO_TOKEN" "$ARENA_URL/runs"
 
-Save the returned run ID. The initial observation contains the price in game dollars of each symbol A–E, issuer names, the market mandate, prior prices (oldest first), cash, shares, fees, and the news index. Read the mandate for the economic meaning of the figures in this market. Each news entry has a relative URL. GET it with the same header to read the text or download the PNG. Document retrieval and ordinary local computation are free.
+Save the returned run ID. The initial observation contains the price in game dollars of each symbol A–E, business names, the market rules, prior prices (oldest first), cash, shares, fees, and the news index. The `mandate` field tells you what the figures mean for this market. Each news entry has a relative URL. GET it with the same header to read the text or download the PNG. Document retrieval and ordinary local computation are free.
 
 For example, to allocate 30% to A and keep 70% in cash in round 1:
 

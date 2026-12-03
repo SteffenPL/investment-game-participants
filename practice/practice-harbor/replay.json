@@ -2,42 +2,42 @@
   {
     "item": 2,
     "move_pct": 16.13,
-    "reason": "The certified containers cleared figure was 111 against a plan of 80.",
+    "reason": "Salmon: 111 fish boxes sold, compared with 80 expected.",
     "round": 2,
     "symbol": "A"
   },
   {
     "item": 1,
     "move_pct": -20.4,
-    "reason": "The certified containers cleared figure was 78 against a plan of 125.",
+    "reason": "Sardines: 78 fish boxes sold, compared with 125 expected.",
     "round": 5,
     "symbol": "D"
   },
   {
     "item": 2,
     "move_pct": 14.84,
-    "reason": "The certified containers cleared figure was 329 against a plan of 240.",
+    "reason": "Herring: 329 fish boxes sold, compared with 240 expected.",
     "round": 9,
     "symbol": "E"
   },
   {
     "item": 4,
     "move_pct": -17.94,
-    "reason": "The certified containers cleared figure was 48 against a plan of 80.",
+    "reason": "Cod: 48 fish boxes sold, compared with 80 expected.",
     "round": 12,
     "symbol": "B"
   },
   {
     "item": 6,
     "move_pct": 19.35,
-    "reason": "The certified containers cleared figure was 172 against a plan of 125.",
+    "reason": "Sardines: 172 fish boxes sold, compared with 125 expected.",
     "round": 16,
     "symbol": "D"
   },
   {
     "item": 3,
     "move_pct": -16.06,
-    "reason": "The certified containers cleared figure was 154 against a plan of 240.",
+    "reason": "Tuna: 154 fish boxes sold, compared with 240 expected.",
     "round": 19,
     "symbol": "C"
   }

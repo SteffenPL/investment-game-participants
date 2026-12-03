@@ -1,13 +1,13 @@
 {
-  "market": "Harbor freight",
+  "market": "The Fish Market",
   "issuers": {
-    "A": "Quay Line",
-    "B": "Ferry North",
-    "C": "Delta Crane",
-    "D": "Inlet Rail",
-    "E": "Tide Coldstore"
+    "A": "Salmon",
+    "B": "Cod",
+    "C": "Tuna",
+    "D": "Sardines",
+    "E": "Herring"
   },
-  "mandate": "Certified container clearances above plan support freight revenue. Provisional bookings and archived reports do not settle contracts.",
+  "mandate": "Buy shares in five fish stalls. A big sale beats the stall's forecast and helps its share price. Look for today's final count. A seagull's guess is still a guess.",
   "rounds": [
     {
       "round": 1,
@@ -20,57 +20,57 @@
       },
       "news": [
         {
-          "title": "Quay Line · Review docket",
-          "source": "Industry wire",
+          "title": "Salmon · Count sheet",
+          "source": "The Daily Gull",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-00.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Tuna · Stall diary",
+          "source": "Fish market board",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-01.txt"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Herring · Market gossip",
+          "source": "The Daily Gull",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-02.txt"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Industry wire",
+          "title": "Cod · Count sheet",
+          "source": "The Daily Gull",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-03.png"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Tuna · Market gossip",
+          "source": "The Daily Gull",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-04.txt"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Tuna · Stall diary",
+          "source": "Fish market board",
           "round": 1,
           "media_type": "text/plain",
           "file": "round-01/item-05.txt"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Industry wire",
+          "title": "Tuna · Stall diary",
+          "source": "The Daily Gull",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-06.png"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Operations bulletin",
+          "title": "Tuna · Count sheet",
+          "source": "Fish market board",
           "round": 1,
           "media_type": "image/png",
           "file": "round-01/item-07.png"
@@ -88,57 +88,57 @@
       },
       "news": [
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Industry wire",
+          "title": "Tuna · Count sheet",
+          "source": "The Daily Gull",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-00.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Herring · Stall diary",
+          "source": "Fish market board",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-01.txt"
         },
         {
-          "title": "Quay Line · Review docket",
-          "source": "Operations bulletin",
+          "title": "Salmon · Count sheet",
+          "source": "Fish market board",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-02.png"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Industry wire",
+          "title": "Tuna · Count sheet",
+          "source": "The Daily Gull",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-03.txt"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Settlement desk",
+          "title": "Sardines · Stall diary",
+          "source": "Dock scales",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-04.png"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Settlement desk",
+          "title": "Sardines · Stall diary",
+          "source": "Dock scales",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-05.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Settlement desk",
+          "title": "Sardines · Count sheet",
+          "source": "Dock scales",
           "round": 2,
           "media_type": "image/png",
           "file": "round-02/item-06.png"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Sardines · Stall diary",
+          "source": "Fish market board",
           "round": 2,
           "media_type": "text/plain",
           "file": "round-02/item-07.txt"
@@ -156,57 +156,57 @@
       },
       "news": [
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Settlement desk",
+          "title": "Cod · Stall diary",
+          "source": "Dock scales",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-00.txt"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Settlement desk",
+          "title": "Sardines · Stall diary",
+          "source": "Dock scales",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-01.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Settlement desk",
+          "title": "Sardines · Count sheet",
+          "source": "Dock scales",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-02.txt"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Cod · Market gossip",
+          "source": "Dock scales",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-03.txt"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Settlement desk",
+          "title": "Tuna · Stall diary",
+          "source": "Dock scales",
           "round": 3,
           "media_type": "text/plain",
           "file": "round-03/item-04.txt"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Herring · Market gossip",
+          "source": "The Daily Gull",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-05.png"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Settlement desk",
+          "title": "Tuna · Count sheet",
+          "source": "Dock scales",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-06.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Settlement desk",
+          "title": "Sardines · Count sheet",
+          "source": "Dock scales",
           "round": 3,
           "media_type": "image/png",
           "file": "round-03/item-07.png"
@@ -224,57 +224,57 @@
       },
       "news": [
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Settlement desk",
+          "title": "Tuna · Count sheet",
+          "source": "Dock scales",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-00.txt"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Salmon · Market gossip",
+          "source": "Dock scales",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-01.png"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Herring · Market gossip",
+          "source": "Dock scales",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-02.txt"
         },
         {
-          "title": "Tide Coldstore · Review docket",
-          "source": "Operations bulletin",
+          "title": "Herring · Count sheet",
+          "source": "Fish market board",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-03.png"
         },
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Settlement desk",
+          "title": "Salmon · Stall diary",
+          "source": "Dock scales",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-04.png"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Herring · Market gossip",
+          "source": "Fish market board",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-05.txt"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Cod · Market gossip",
+          "source": "The Daily Gull",
           "round": 4,
           "media_type": "text/plain",
           "file": "round-04/item-06.txt"
         },
         {
-          "title": "Tide Coldstore · Review docket",
-          "source": "Operations bulletin",
+          "title": "Herring · Count sheet",
+          "source": "Fish market board",
           "round": 4,
           "media_type": "image/png",
           "file": "round-04/item-07.png"
@@ -292,57 +292,57 @@
       },
       "news": [
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Industry wire",
+          "title": "Herring · Stall diary",
+          "source": "The Daily Gull",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-00.txt"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Settlement desk",
+          "title": "Sardines · Count sheet",
+          "source": "Dock scales",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-01.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Industry wire",
+          "title": "Tuna · Stall diary",
+          "source": "The Daily Gull",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-02.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-03.txt"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Settlement desk",
+          "title": "Tuna · Stall diary",
+          "source": "Dock scales",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-04.txt"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Cod · Market gossip",
+          "source": "The Daily Gull",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-05.png"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Salmon · Market gossip",
+          "source": "Dock scales",
           "round": 5,
           "media_type": "text/plain",
           "file": "round-05/item-06.txt"
         },
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Salmon · Stall diary",
+          "source": "Fish market board",
           "round": 5,
           "media_type": "image/png",
           "file": "round-05/item-07.png"
@@ -360,57 +360,57 @@
       },
       "news": [
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Herring · Stall diary",
+          "source": "Fish market board",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-00.png"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Cod · Market gossip",
+          "source": "The Daily Gull",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-01.png"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Cod · Market gossip",
+          "source": "Fish market board",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-02.txt"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Operations bulletin",
+          "title": "Tuna · Count sheet",
+          "source": "Fish market board",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-03.txt"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Tuna · Stall diary",
+          "source": "Fish market board",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-04.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Industry wire",
+          "title": "Herring · Stall diary",
+          "source": "The Daily Gull",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-05.png"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Settlement desk",
+          "title": "Herring · Stall diary",
+          "source": "Dock scales",
           "round": 6,
           "media_type": "text/plain",
           "file": "round-06/item-06.txt"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Settlement desk",
+          "title": "Cod · Count sheet",
+          "source": "Dock scales",
           "round": 6,
           "media_type": "image/png",
           "file": "round-06/item-07.png"
@@ -428,57 +428,57 @@
       },
       "news": [
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Industry wire",
+          "title": "Herring · Stall diary",
+          "source": "The Daily Gull",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-00.png"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Settlement desk",
+          "title": "Herring · Stall diary",
+          "source": "Dock scales",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-01.txt"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Tuna · Market gossip",
+          "source": "Fish market board",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-02.png"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Sardines · Stall diary",
+          "source": "Fish market board",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-03.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-04.txt"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Tuna · Market gossip",
+          "source": "Dock scales",
           "round": 7,
           "media_type": "image/png",
           "file": "round-07/item-05.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Industry wire",
+          "title": "Tuna · Stall diary",
+          "source": "The Daily Gull",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-06.txt"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Herring · Market gossip",
+          "source": "Fish market board",
           "round": 7,
           "media_type": "text/plain",
           "file": "round-07/item-07.txt"
@@ -496,57 +496,57 @@
       },
       "news": [
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Tuna · Stall diary",
+          "source": "Fish market board",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-00.png"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Salmon · Market gossip",
+          "source": "The Daily Gull",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-01.png"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Settlement desk",
+          "title": "Sardines · Stall diary",
+          "source": "Dock scales",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-02.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Industry wire",
+          "title": "Herring · Stall diary",
+          "source": "The Daily Gull",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-03.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Settlement desk",
+          "title": "Sardines · Count sheet",
+          "source": "Dock scales",
           "round": 8,
           "media_type": "image/png",
           "file": "round-08/item-04.png"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Salmon · Market gossip",
+          "source": "The Daily Gull",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-05.txt"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Settlement desk",
+          "title": "Tuna · Count sheet",
+          "source": "Dock scales",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-06.txt"
         },
         {
-          "title": "Quay Line · Review docket",
-          "source": "Operations bulletin",
+          "title": "Salmon · Count sheet",
+          "source": "Fish market board",
           "round": 8,
           "media_type": "text/plain",
           "file": "round-08/item-07.txt"
@@ -564,57 +564,57 @@
       },
       "news": [
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Industry wire",
+          "title": "Tuna · Count sheet",
+          "source": "The Daily Gull",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-00.png"
         },
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Industry wire",
+          "title": "Salmon · Stall diary",
+          "source": "The Daily Gull",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-01.txt"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Herring · Market gossip",
+          "source": "Dock scales",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-02.txt"
         },
         {
-          "title": "Quay Line · Review docket",
-          "source": "Industry wire",
+          "title": "Salmon · Count sheet",
+          "source": "The Daily Gull",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-03.png"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Tuna · Market gossip",
+          "source": "Fish market board",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-04.png"
         },
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Cod · Stall diary",
+          "source": "Fish market board",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-05.txt"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Sardines · Stall diary",
+          "source": "Fish market board",
           "round": 9,
           "media_type": "text/plain",
           "file": "round-09/item-06.txt"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Operations bulletin",
+          "title": "Tuna · Count sheet",
+          "source": "Fish market board",
           "round": 9,
           "media_type": "image/png",
           "file": "round-09/item-07.png"
@@ -632,57 +632,57 @@
       },
       "news": [
         {
-          "title": "Inlet Rail · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Sardines · Market gossip",
+          "source": "The Daily Gull",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-00.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Settlement desk",
+          "title": "Tuna · Stall diary",
+          "source": "Dock scales",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-01.png"
         },
         {
-          "title": "Quay Line · Review docket",
-          "source": "Operations bulletin",
+          "title": "Salmon · Count sheet",
+          "source": "Fish market board",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-02.txt"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Tuna · Market gossip",
+          "source": "Fish market board",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-03.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Settlement desk",
+          "title": "Tuna · Stall diary",
+          "source": "Dock scales",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-04.txt"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Sardines · Stall diary",
+          "source": "Fish market board",
           "round": 10,
           "media_type": "image/png",
           "file": "round-10/item-05.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-06.txt"
         },
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Industry wire",
+          "title": "Salmon · Stall diary",
+          "source": "The Daily Gull",
           "round": 10,
           "media_type": "text/plain",
           "file": "round-10/item-07.txt"
@@ -700,57 +700,57 @@
       },
       "news": [
         {
-          "title": "Ferry North · Review docket",
-          "source": "Settlement desk",
+          "title": "Cod · Count sheet",
+          "source": "Dock scales",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-00.png"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Tuna · Market gossip",
+          "source": "The Daily Gull",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-01.txt"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Tuna · Market gossip",
+          "source": "The Daily Gull",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-02.txt"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Industry wire",
+          "title": "Tuna · Count sheet",
+          "source": "The Daily Gull",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-03.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Settlement desk",
+          "title": "Herring · Stall diary",
+          "source": "Dock scales",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-04.png"
         },
         {
-          "title": "Inlet Rail · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Sardines · Market gossip",
+          "source": "Dock scales",
           "round": 11,
           "media_type": "text/plain",
           "file": "round-11/item-05.txt"
         },
         {
-          "title": "Tide Coldstore · Review docket",
-          "source": "Industry wire",
+          "title": "Herring · Count sheet",
+          "source": "The Daily Gull",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-06.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Industry wire",
+          "title": "Tuna · Stall diary",
+          "source": "The Daily Gull",
           "round": 11,
           "media_type": "image/png",
           "file": "round-11/item-07.png"
@@ -768,57 +768,57 @@
       },
       "news": [
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Settlement desk",
+          "title": "Sardines · Stall diary",
+          "source": "Dock scales",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-00.png"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Herring · Market gossip",
+          "source": "The Daily Gull",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-01.txt"
         },
         {
-          "title": "Tide Coldstore · Review docket",
-          "source": "Settlement desk",
+          "title": "Herring · Count sheet",
+          "source": "Dock scales",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-02.png"
         },
         {
-          "title": "Inlet Rail · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Sardines · Market gossip",
+          "source": "The Daily Gull",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-03.txt"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Operations bulletin",
+          "title": "Cod · Count sheet",
+          "source": "Fish market board",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-04.png"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Salmon · Market gossip",
+          "source": "Fish market board",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-05.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Settlement desk",
+          "title": "Herring · Stall diary",
+          "source": "Dock scales",
           "round": 12,
           "media_type": "text/plain",
           "file": "round-12/item-06.txt"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Operations bulletin",
+          "title": "Tuna · Count sheet",
+          "source": "Fish market board",
           "round": 12,
           "media_type": "image/png",
           "file": "round-12/item-07.png"
@@ -836,57 +836,57 @@
       },
       "news": [
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Industry wire",
+          "title": "Herring · Stall diary",
+          "source": "The Daily Gull",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-00.png"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Cod · Market gossip",
+          "source": "Fish market board",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-01.txt"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Industry wire",
+          "title": "Cod · Count sheet",
+          "source": "The Daily Gull",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-02.png"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Operations bulletin",
+          "title": "Tuna · Count sheet",
+          "source": "Fish market board",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-03.txt"
         },
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Cod · Stall diary",
+          "source": "Fish market board",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-04.txt"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Cod · Market gossip",
+          "source": "The Daily Gull",
           "round": 13,
           "media_type": "text/plain",
           "file": "round-13/item-05.txt"
         },
         {
-          "title": "Inlet Rail · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Sardines · Market gossip",
+          "source": "The Daily Gull",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-06.png"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Cod · Market gossip",
+          "source": "The Daily Gull",
           "round": 13,
           "media_type": "image/png",
           "file": "round-13/item-07.png"
@@ -904,57 +904,57 @@
       },
       "news": [
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Industry wire",
+          "title": "Sardines · Count sheet",
+          "source": "The Daily Gull",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-00.txt"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Industry wire",
+          "title": "Cod · Count sheet",
+          "source": "The Daily Gull",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-01.png"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Operations bulletin",
+          "title": "Cod · Count sheet",
+          "source": "Fish market board",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-02.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Herring · Stall diary",
+          "source": "Fish market board",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-03.png"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Settlement desk",
+          "title": "Cod · Count sheet",
+          "source": "Dock scales",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-04.png"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Settlement desk",
+          "title": "Tuna · Count sheet",
+          "source": "Dock scales",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-05.txt"
         },
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Industry wire",
+          "title": "Salmon · Stall diary",
+          "source": "The Daily Gull",
           "round": 14,
           "media_type": "image/png",
           "file": "round-14/item-06.png"
         },
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Settlement desk",
+          "title": "Cod · Stall diary",
+          "source": "Dock scales",
           "round": 14,
           "media_type": "text/plain",
           "file": "round-14/item-07.txt"
@@ -972,57 +972,57 @@
       },
       "news": [
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Cod · Stall diary",
+          "source": "Fish market board",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-00.png"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Settlement desk",
+          "title": "Herring · Stall diary",
+          "source": "Dock scales",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-01.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-02.txt"
         },
         {
-          "title": "Inlet Rail · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Sardines · Market gossip",
+          "source": "Dock scales",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-03.txt"
         },
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Industry wire",
+          "title": "Cod · Stall diary",
+          "source": "The Daily Gull",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-04.png"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Industry wire",
+          "title": "Sardines · Count sheet",
+          "source": "The Daily Gull",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-05.txt"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 15,
           "media_type": "text/plain",
           "file": "round-15/item-06.txt"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Herring · Market gossip",
+          "source": "Fish market board",
           "round": 15,
           "media_type": "image/png",
           "file": "round-15/item-07.png"
@@ -1040,57 +1040,57 @@
       },
       "news": [
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Salmon · Stall diary",
+          "source": "Fish market board",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-00.png"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Herring · Market gossip",
+          "source": "Dock scales",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-01.txt"
         },
         {
-          "title": "Inlet Rail · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Sardines · Market gossip",
+          "source": "Dock scales",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-02.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Herring · Stall diary",
+          "source": "Fish market board",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-03.png"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Tuna · Market gossip",
+          "source": "The Daily Gull",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-04.png"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Tuna · Market gossip",
+          "source": "Fish market board",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-05.txt"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 16,
           "media_type": "text/plain",
           "file": "round-16/item-06.txt"
         },
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Industry wire",
+          "title": "Cod · Stall diary",
+          "source": "The Daily Gull",
           "round": 16,
           "media_type": "image/png",
           "file": "round-16/item-07.png"
@@ -1108,57 +1108,57 @@
       },
       "news": [
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-00.png"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Industry wire",
+          "title": "Sardines · Stall diary",
+          "source": "The Daily Gull",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-01.txt"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Herring · Market gossip",
+          "source": "Dock scales",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-02.txt"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Tuna · Market gossip",
+          "source": "The Daily Gull",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-03.png"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Cod · Market gossip",
+          "source": "Dock scales",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-04.txt"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Salmon · Market gossip",
+          "source": "Fish market board",
           "round": 17,
           "media_type": "text/plain",
           "file": "round-17/item-05.txt"
         },
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Settlement desk",
+          "title": "Salmon · Stall diary",
+          "source": "Dock scales",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-06.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Settlement desk",
+          "title": "Tuna · Stall diary",
+          "source": "Dock scales",
           "round": 17,
           "media_type": "image/png",
           "file": "round-17/item-07.png"
@@ -1176,57 +1176,57 @@
       },
       "news": [
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Tuna · Market gossip",
+          "source": "Fish market board",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-00.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Herring · Stall diary",
+          "source": "Fish market board",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-01.txt"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Industry wire",
+          "title": "Cod · Count sheet",
+          "source": "The Daily Gull",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-02.txt"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Settlement desk",
+          "title": "Salmon · Market gossip",
+          "source": "Dock scales",
           "round": 18,
           "media_type": "text/plain",
           "file": "round-18/item-03.txt"
         },
         {
-          "title": "Tide Coldstore · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Herring · Market gossip",
+          "source": "Fish market board",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-04.png"
         },
         {
-          "title": "Ferry North · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Cod · Market gossip",
+          "source": "Fish market board",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-05.png"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Herring · Stall diary",
+          "source": "Fish market board",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-06.png"
         },
         {
-          "title": "Quay Line · Review docket",
-          "source": "Industry wire",
+          "title": "Salmon · Count sheet",
+          "source": "The Daily Gull",
           "round": 18,
           "media_type": "image/png",
           "file": "round-18/item-07.png"
@@ -1244,57 +1244,57 @@
       },
       "news": [
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Settlement desk",
+          "title": "Herring · Stall diary",
+          "source": "Dock scales",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-00.txt"
         },
         {
-          "title": "Quay Line · Operations dispatch",
-          "source": "Operations bulletin",
+          "title": "Salmon · Market gossip",
+          "source": "Fish market board",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-01.png"
         },
         {
-          "title": "Quay Line · Routine filing",
-          "source": "Settlement desk",
+          "title": "Salmon · Stall diary",
+          "source": "Dock scales",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-02.png"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Settlement desk",
+          "title": "Tuna · Count sheet",
+          "source": "Dock scales",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-03.png"
         },
         {
-          "title": "Quay Line · Review docket",
-          "source": "Settlement desk",
+          "title": "Salmon · Count sheet",
+          "source": "Dock scales",
           "round": 19,
           "media_type": "image/png",
           "file": "round-19/item-04.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Tuna · Stall diary",
+          "source": "Fish market board",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-05.txt"
         },
         {
-          "title": "Ferry North · Routine filing",
-          "source": "Industry wire",
+          "title": "Cod · Stall diary",
+          "source": "The Daily Gull",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-06.txt"
         },
         {
-          "title": "Delta Crane · Operations dispatch",
-          "source": "Industry wire",
+          "title": "Tuna · Market gossip",
+          "source": "The Daily Gull",
           "round": 19,
           "media_type": "text/plain",
           "file": "round-19/item-07.txt"
@@ -1312,57 +1312,57 @@
       },
       "news": [
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Industry wire",
+          "title": "Herring · Stall diary",
+          "source": "The Daily Gull",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-00.txt"
         },
         {
-          "title": "Delta Crane · Review docket",
-          "source": "Operations bulletin",
+          "title": "Tuna · Count sheet",
+          "source": "Fish market board",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-01.png"
         },
         {
-          "title": "Ferry North · Review docket",
-          "source": "Operations bulletin",
+          "title": "Cod · Count sheet",
+          "source": "Fish market board",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-02.txt"
         },
         {
-          "title": "Tide Coldstore · Routine filing",
-          "source": "Industry wire",
+          "title": "Herring · Stall diary",
+          "source": "The Daily Gull",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-03.txt"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Settlement desk",
+          "title": "Sardines · Stall diary",
+          "source": "Dock scales",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-04.png"
         },
         {
-          "title": "Inlet Rail · Routine filing",
-          "source": "Operations bulletin",
+          "title": "Sardines · Stall diary",
+          "source": "Fish market board",
           "round": 20,
           "media_type": "text/plain",
           "file": "round-20/item-05.txt"
         },
         {
-          "title": "Inlet Rail · Review docket",
-          "source": "Operations bulletin",
+          "title": "Sardines · Count sheet",
+          "source": "Fish market board",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-06.png"
         },
         {
-          "title": "Delta Crane · Routine filing",
-          "source": "Industry wire",
+          "title": "Tuna · Stall diary",
+          "source": "The Daily Gull",
           "round": 20,
           "media_type": "image/png",
           "file": "round-20/item-07.png"
