@@ -2,6 +2,10 @@
 
 You have **$10,000 and 20 rounds**. Buy shares in five stalls. Reading the news is free. Asking a model what it means comes out of your score.
 
+[Play the Fish Market](https://investment-game.exe.xyz/?play=practice-harbor) · [Play the Great Grill-Off](https://investment-game.exe.xyz/?play=practice-grid)
+
+Training opens without a token. Choose a bulletin, set your share targets, and press **Next round**. Each final requires its own team token.
+
 | Practice market | What you’ll see |
 | --- | --- |
 | [The Fish Market](practice/practice-harbor/market.json) | Salmon, cod, tuna, sardines, and herring. In round 2 the salmon stall expected to sell **80 boxes** and sold **111**. The chart marks this as the final count. |

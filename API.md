@@ -2,6 +2,10 @@
 
 Build a client that manages $10,000 across five fictional businesses for 20 rounds. Your organizer provides the HTTPS base URL and one bearer token per scenario. Keep these credentials on your machine. Use the two practice scenarios to develop. Tag your strategy commit before you receive final access. Run that same strategy twice with fresh memory, once per final token. Your tournament score is the average of the two ending net wealth figures.
 
+## Open training
+
+Play by hand at [Valley Market](https://investment-game.exe.xyz/). Both training stalls open without a token. To use the same public mode from code, POST `{"decisions":[]}` to `/practice/practice-harbor/play` or `/practice/practice-grid/play`. Read the returned `state` and its news URLs. Append one decision to your history and POST it again for the next observation and receipt. Sending an empty history restarts training. This mode uses local history and has no metered model calls. The team protocol below supports stored runs, inference, and scored finals.
+
 ## Play a round
 
 All paths below are relative to the base URL. Send the scenario credential in the Authorization header on game requests. This opens a practice run or opens/resumes the single final run:
