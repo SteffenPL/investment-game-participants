@@ -23,4 +23,6 @@ Training opens without a token. Choose a bulletin, set your share targets, and p
 2. Read the market rules, prices, and news index. Fetch the text or images you want. Send `{"hold":true}` or portfolio percentages to `POST /runs/{id}/rounds/{round}`.
 3. Wait for the receipt and next observation. Repeat through round 20. Your score is closing cash plus the value of your shares, minus model fees.
 
+After round 20, share `state.watch_url` to let spectators watch your score unfold.
+
 [Full API and retry rules](API.md) · [Python helper](client.py) · [Model prices](https://investment-game.exe.xyz/pricing)
